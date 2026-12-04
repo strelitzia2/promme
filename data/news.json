@@ -1,7 +1,286 @@
 {
- "updated_at": "2026-12-04T15:00:22+00:00",
+ "updated_at": "2026-12-04T22:35:04+00:00",
  "count": 150,
  "items": [
+  {
+   "id": "7191a8a4a9ec",
+   "title": "[AI 커머스 대전 ①] 빗장 거는 쿠팡·네이버 vs 문 여는 G마켓·컬리…...",
+   "url": "https://www.economytalk.kr/news/articleView.html?idxno=425711",
+   "source": "economytalk.kr",
+   "published": "2026-12-04T22:30:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "311410d6ca5e",
+   "title": "팀스파르타, ‘AI 캠퍼스’ 모집 목표 초과 달성···2027년 지방 진출...",
+   "url": "https://sports.khan.co.kr/article/202612050727003?pt=nv",
+   "source": "sports.khan.co.kr",
+   "published": "2026-12-04T22:28:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "367bd14c9589",
+   "title": "[美증시] 앤트로픽만 폭풍 랠리…나스닥100 편입에 오픈AI 매출 부진까지",
+   "url": "https://www.mediapen.com/news/view/1142615",
+   "source": "mediapen.com",
+   "published": "2026-12-04T22:24:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "f3c2ef5e3f65",
+   "title": "앤트로픽(ANT), 기업용 AI 시장서 오픈AI 앞질러…클로드 돌풍에 매출 경...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=850069",
+   "source": "jemin.com",
+   "published": "2026-12-04T22:20:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "552772799c13",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T22:07:35+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "9eacb3224e19",
+   "title": "삼전닉스 개미들 비명…'오픈AI 악재'에 다시 급락",
+   "url": "https://www.fnnews.com/news/202612042218276530",
+   "source": "fnnews.com",
+   "published": "2026-12-04T22:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "68f1b94c7343",
+   "title": "[12월4일] 알트먼이 예고한 2027년 'AI 르네상스'…누구나 '우주 최고의...",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218097",
+   "source": "aitimes.com",
+   "published": "2026-12-04T22:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "3b7dd6bda48a",
+   "title": "FT \"앤스로픽·오픈AI, 중국 등 국가 해킹에 취약\"",
+   "url": "https://www.newspim.com/news/view/20261205000020",
+   "source": "newspim.com",
+   "published": "2026-12-04T22:00:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "0835e4879af6",
+   "title": "나스닥, 엔비디아·오픈AI 악재에 2.4% ↓...비트코인 5만弗 붕괴 [데일...",
+   "url": "https://www.sedaily.com/article/20123100?ref=naver",
+   "source": "sedaily.com",
+   "published": "2026-12-04T21:51:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "0e7a3b793112",
+   "title": "뉴욕증시, 엔비디아·오픈AI 악재에 하락…나스닥 2.4%↓",
+   "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285328",
+   "source": "womennews.co.kr",
+   "published": "2026-12-04T21:35:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "4149f99dbe2f",
+   "title": "[뉴욕증시] 엔비디아·AI 매도세에 일제히 하락…속슬(SOXL), 19.8%↓",
+   "url": "https://www.fnnews.com/news/202612050631036478",
+   "source": "fnnews.com",
+   "published": "2026-12-04T21:35:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "94a538722190",
+   "title": "EU, 앤트로픽·오픈AI 조사 착수 전망…AI 에이전트 해킹 사고 겨냥",
+   "url": "https://www.ddaily.co.kr/page/view/2026120506252655423",
+   "source": "ddaily.co.kr",
+   "published": "2026-12-04T21:26:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "4dc5fad63d1d",
+   "title": "AI 해킹 공포에...비트코인, 2년만에 5만弗 붕괴",
+   "url": "https://www.sedaily.com/article/20123097?ref=naver",
+   "source": "sedaily.com",
+   "published": "2026-12-04T21:15:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "f25d2ffdf247",
+   "title": "'AI·양자컴 공포'에 17년간 잠든 비트코인도 이동…\"안전한 지갑 주소로...",
+   "url": "https://www.news1.kr/finance/blockchain-fintech/6376687",
+   "source": "news1.kr",
+   "published": "2026-12-04T21:10:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "de80ce686bae",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T21:02:42+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "97789b32b50c",
+   "title": "\"대기 줄었다\"…AI, 10분만에 의뢰 회신서 뚝딱[빠정예진]",
+   "url": "https://www.newsis.com/view/NISX20261204_0003895680",
+   "source": "newsis.com",
+   "published": "2026-12-04T21:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "bd5a0404b123",
+   "title": "\"앤트로픽·오픈AI, 중국 등 국가 차원 해킹 공격에 취약\"",
+   "url": "https://www.news1.kr/world/usa-canada/6377016",
+   "source": "news1.kr",
+   "published": "2026-12-04T21:01:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "2363b049ff83",
+   "title": "제미나이 제친 이 앱...'피클' 너무 편한데 우려도",
+   "url": "https://biz.sbs.co.kr/article_hub/20000350704?division=NAVER",
+   "source": "biz.sbs.co.kr",
+   "published": "2026-12-04T21:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "5ed559f4ca8e",
+   "title": "[약국에서 바로 쓰는 AI] 관광객이 찾는 'K-뷰티 약국 제품' AI로 예습하...",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550650",
+   "source": "kpanews.co.kr",
+   "published": "2026-12-04T20:54:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "b616f05d708b",
+   "title": "OpenAI offers California government agencies discounted AI tools",
+   "url": "https://econotimes.com/OpenAI-offers-California-government-agencies-discounted-AI-tools-1783514",
+   "source": "econotimes.com",
+   "published": "2026-12-04T20:42:00+00:00",
+   "tag": "할인",
+   "lang": "en"
+  },
+  {
+   "id": "7ad57558c559",
+   "title": "Sarah Friar Says ChatGPT Ads Reached $3 Billion Annualized Run Rate After...",
+   "url": "https://econotimes.com/Sarah-Friar-Says-ChatGPT-Ads-Reached-3-Billion-Annualized-Run-Rate-After-Cyber-Monday-1783503",
+   "source": "econotimes.com",
+   "published": "2026-12-04T20:32:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "dcc8a2cd7fec",
+   "title": "오직 매출…IPO 앞둔 오픈AI, 목표 밑돌자 AI주 '흔들'",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01203766645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "edaily.co.kr",
+   "published": "2026-12-04T20:31:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "7bbc7bca5d17",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T18:52:15+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "97ff39e073bd",
+   "title": "앤트로픽·오픈AI, 유럽서 AI 안전성 조사 직면…글로벌 매출 3% 과징금...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=850016",
+   "source": "jemin.com",
+   "published": "2026-12-04T18:42:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "c38d3988e51f",
+   "title": "California Agreement Opens Lower-Cost ChatGPT Access to Government Agenci...",
+   "url": "https://econotimes.com/California-Agreement-Opens-Lower-Cost-ChatGPT-Access-to-Government-Agencies-1783436",
+   "source": "econotimes.com",
+   "published": "2026-12-04T17:12:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "60eed4a63672",
+   "title": "AI 보안 위협에…암호화폐 1700억 달러 증발",
+   "url": "https://www.joongang.co.kr/article/25484837",
+   "source": "joongang.co.kr",
+   "published": "2026-12-04T16:37:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "eb6f9251e44c",
+   "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
+   "url": "https://www.hankyung.com/article/202612050916i",
+   "source": "hankyung.com",
+   "published": "2026-12-04T16:31:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "9d2088865661",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "published": "2026-12-04T16:00:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "5360e0457d41",
+   "title": "AI, 50년 된 암호체계 흔든다",
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/05/KYFTE6NGFVHGTHFKAC743NCHBI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "source": "chosun.com",
+   "published": "2026-12-04T15:40:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "889b47f2604e",
+   "title": "“목표만 정해주면 AI 스스로 해커되는 시대… AI는 AI로 막아야”",
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/05/DBY7EJAYXZAZHAIUKKRCO2O3KU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "source": "chosun.com",
+   "published": "2026-12-04T15:38:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "294380d1fa5d",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face",
+   "published": "2026-12-04T15:30:06+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
   {
    "id": "858f2159df0e",
    "title": "앤트로픽, AI 자본시장 핵심 기업으로 부상…나스닥100 진입 가능성 주...",
@@ -1071,285 +1350,6 @@
    "source": "view.asiae.co.kr",
    "published": "2026-12-04T01:10:00+00:00",
    "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "12243d0a6ea2",
-   "title": "대화는 0.39초, 암 연구는 세포 단위로… 구글, '제미나이 4 라이브'·'셀...",
-   "url": "https://kr.aving.net/news/articleView.html?idxno=1817796",
-   "source": "kr.aving.net",
-   "published": "2026-12-04T01:10:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "eaf71d862144",
-   "title": "\"따뜻한 곳에서 호캉스 하고 싶어\"…챗GPT에 말했더니",
-   "url": "https://www.hankyung.com/article/202612049148g",
-   "source": "hankyung.com",
-   "published": "2026-12-04T01:06:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "13a12cc71485",
-   "title": "묻지 않아도 먼저 말 걸고 외국어 실시간 통역…구글 새 AI",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=02279606645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "source": "edaily.co.kr",
-   "published": "2026-12-04T01:04:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "e24afa1f6a7a",
-   "title": "요기요, 오픈AI '닷츠'와 협력…메뉴 추천 넘어 주문·결제까지",
-   "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323884",
-   "source": "klnews.co.kr",
-   "published": "2026-12-04T00:52:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "1739835bd4a9",
-   "title": "응답 3배 빨라진 구글 음성 AI…AI 글래스 타고 10일 한국 상륙",
-   "url": "https://theopiniontimes.news/%ec%a0%9c%eb%af%b8%eb%82%98%ec%9d%b4-4-%eb%9d%bc%ec%9d%b4%eb%b8%8c-ai%ea%b8%80%eb%9e%98%ec%8a%a4-%ec%b6%9c%ec%8b%9c/",
-   "source": "theopiniontimes.news",
-   "published": "2026-12-04T00:43:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "0c38026855f8",
-   "title": "0.39초 만에 답하는 구글 AI…암 연구 모델도 공개[AI 레이더]",
-   "url": "https://www.fnnews.com/news/202612040927187336",
-   "source": "fnnews.com",
-   "published": "2026-12-04T00:40:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "98d7e4733e76",
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "source": "TechCrunch",
-   "published": "2026-12-04T00:35:52+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "043c60839e64",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "source": "TechCrunch",
-   "published": "2026-12-04T00:14:12+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "dbb2285f26a4",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "url": "https://huggingface.co/blog/qwen4",
-   "source": "Hugging Face",
-   "published": "2026-12-04T00:00:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "c7c22a43cb3e",
-   "title": "[AI리더의 서가] 에이전트 코딩 with 클로드 코드",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217881",
-   "source": "AI타임스",
-   "published": "2026-12-04T00:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "5b9ed455b436",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T22:22:38+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "c02a32600752",
-   "title": "[12월3일] \"AI가 10년 내 암 정복\"...제약업계가 냉소적인 이유",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218060",
-   "source": "AI타임스",
-   "published": "2026-12-03T22:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8c37752fddc9",
-   "title": "젠슨 황, 상원서 여야 집중 추궁...\"수출 관리, 게임용 칩 기업 수준\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218083",
-   "source": "AI타임스",
-   "published": "2026-12-03T21:57:49+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8191b68bbd1b",
-   "title": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
-   "source": "AI타임스",
-   "published": "2026-12-03T20:50:46+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "705fe42cbaad",
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T19:59:55+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "28ab320617ef",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T19:52:11+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "36c7f1e7a273",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "source": "Google",
-   "published": "2026-12-03T18:00:00+00:00",
-   "tag": "출시",
-   "lang": "en"
-  },
-  {
-   "id": "8ec3d30069e3",
-   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "source": "The Hacker News",
-   "published": "2026-12-03T17:45:35+00:00",
-   "tag": "보안",
-   "lang": "en"
-  },
-  {
-   "id": "c3c4b3b0cd85",
-   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T17:36:34+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "e1d559ef09a5",
-   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "source": "The Hacker News",
-   "published": "2026-12-03T17:04:49+00:00",
-   "tag": "보안",
-   "lang": "en"
-  },
-  {
-   "id": "42823a19708e",
-   "title": "The latest AI news we announced in November 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "source": "Google",
-   "published": "2026-12-03T17:00:00+00:00",
-   "tag": "출시",
-   "lang": "en"
-  },
-  {
-   "id": "13c6b4408fa5",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T16:40:08+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "b05b887b7baf",
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T16:27:49+00:00",
-   "tag": "보안",
-   "lang": "en"
-  },
-  {
-   "id": "c794660dc50f",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face",
-   "published": "2026-12-03T15:55:32+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "3b89e611a996",
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T15:48:02+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "ce707188aa07",
-   "title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T15:17:42+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "f289b3124f7e",
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T14:20:33+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "cf4c73d79350",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "62820b412c11",
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "source": "Google",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "ec02305e0a9f",
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source": "OpenAI",
-   "published": "2026-12-03T12:00:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "efe63cccb2a2",
-   "title": "사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218071",
-   "source": "AI타임스",
-   "published": "2026-12-03T09:20:57+00:00",
-   "tag": "출시",
    "lang": "ko"
   }
  ]
