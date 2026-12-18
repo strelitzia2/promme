@@ -1,7 +1,664 @@
 {
- "updated_at": "2026-12-18T05:35:13+00:00",
+ "updated_at": "2026-12-18T12:58:19+00:00",
  "count": 150,
  "items": [
+  {
+   "id": "82eb637c4ca0",
+   "title": "“AI 해킹, AI로 막는다”…해킹 처벌도 두 배로",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742976&ref=A",
+   "source": "news.kbs.co.kr",
+   "published": "2026-12-18T12:41:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "0a859b1ff775",
+   "title": "AI로 AI 해킹 막는다…사이버보안 체계 '사후 대응'에서 '선제 방어'로 ...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94079",
+   "source": "worktoday.co.kr",
+   "published": "2026-12-18T12:40:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "19700dbde41e",
+   "title": "국제융합인재교육평가원, 생성형 AI 지도사 양성과정 개강",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408795",
+   "source": "fntoday.co.kr",
+   "published": "2026-12-18T12:32:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "b40b4aa1230c",
+   "title": "메타 음성 AI, 어려운 질문은 텍스트 모델에 넘기고 대화 이어간다…외...",
+   "url": "https://www.wikitree.co.kr/articles/1184521",
+   "source": "wikitree.co.kr",
+   "published": "2026-12-18T12:10:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "3ae866dfddc0",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T12:02:23+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "8a086d7abc34",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T11:25:19+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "4fe8fa25e603",
+   "title": "국립목포대 AI부트캠프사업단, 해남군 농업인 대상 AI 활용 역량 강화 교...",
+   "url": "https://www.etnews.com/20261218000461",
+   "source": "etnews.com",
+   "published": "2026-12-18T11:19:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "6e81ceb5e44c",
+   "title": "\"만점자 16명이 3명으로\"‥AI 따라 달라진 점수, 믿을 수 있나?",
+   "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001678_37004.html",
+   "source": "imnews.imbc.com",
+   "published": "2026-12-18T11:16:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "505aa99f1801",
+   "title": "중국 AI 없었으면 챗GPT 이용료 월 2900만원씩 냈을까",
+   "url": "https://weekly.khan.co.kr/article/202612182000001",
+   "source": "weekly.khan.co.kr",
+   "published": "2026-12-18T11:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "113899f8f96e",
+   "title": "[AI 예측] 발표 없는 오퍼스 5.6, 연내 출시 59%…16%p 급등",
+   "url": "http://coinreaders.com/279757",
+   "source": "coinreaders.com",
+   "published": "2026-12-18T10:44:00+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "9c2cf199a820",
+   "title": "[이슈빡] 전국민 비서 '모두의 AI'…출시하자마자 성능 논란",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900119&plink=ORI&cooper=NAVER",
+   "source": "news.sbs.co.kr",
+   "published": "2026-12-18T10:29:00+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "67c5676c9adb",
+   "title": "\"AI 에이전트 해킹을 역으로 이용\"…강원랜드 新 보안기술 주목",
+   "url": "https://www.news1.kr/local/kangwon/6392112",
+   "source": "news1.kr",
+   "published": "2026-12-18T10:16:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "d4f5a623c343",
+   "title": "배경훈 \"'모두의 AI' 해외서도 주목…국산 AI 수출 모색\"",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2033065",
+   "source": "m-i.kr",
+   "published": "2026-12-18T10:10:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "b418f5746976",
+   "title": "AI 해킹 AI로 차단…처벌 최대 징역 20년으로",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261218190459Cid",
+   "source": "yonhapnewstv.co.kr",
+   "published": "2026-12-18T10:05:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "424964c8f7ae",
+   "title": "This Little-Known Company Is Propping Up the A.I. Boom. What if It Collap...",
+   "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html?partner=naver",
+   "source": "nytimes.com",
+   "published": "2026-12-18T10:02:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "f03c56705941",
+   "title": "“계속해, 넌 할 수 있어”…AI에 ‘해킹 외주’ 주는 해커들 [AI, 뭐래?...",
+   "url": "https://biz.heraldcorp.com/article/10973636?ref=naver",
+   "source": "biz.heraldcorp.com",
+   "published": "2026-12-18T10:01:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "97b63fb0a0ac",
+   "title": "소비자물가 마라탕·챗GPT 구독료 넣었다, 고사리·유치원비 빠졌다",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=852922",
+   "source": "jemin.com",
+   "published": "2026-12-18T09:56:00+00:00",
+   "tag": "할인",
+   "lang": "ko"
+  },
+  {
+   "id": "7ba3130f1908",
+   "title": "배경훈 \"'모두의 AI' 여러 나라가 주목…중동·중앙亞 수출 모색\"",
+   "url": "https://www.jasm.co.kr/news/view/328651/?sc=Naver",
+   "source": "jasm.co.kr",
+   "published": "2026-12-18T09:50:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "fe28b70afb4c",
+   "title": "정부, 'AI 에이전트' 산업 키운다…내년 실증 본격화",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04034406645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "edaily.co.kr",
+   "published": "2026-12-18T09:21:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "bd3f6a144fbd",
+   "title": "앤트로픽, AI로 생물학 가설 270개 쏟아냈다…검증에 1억불 지원",
+   "url": "https://www.yna.co.kr/view/AKR20261218159500017?input=1195m",
+   "source": "yna.co.kr",
+   "published": "2026-12-18T09:13:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "f674662eb4a1",
+   "title": "'그록 이용자 사망' 유족, 스페이스X 상대 소송 제기",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248759",
+   "source": "safetimes.co.kr",
+   "published": "2026-12-18T09:12:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "f17702d08b65",
+   "title": "'AI 정부 실험실' 해킹에 개발과제 69개 유출…행안부 “보안 관리 강화...",
+   "url": "https://www.etnews.com/20261218000446",
+   "source": "etnews.com",
+   "published": "2026-12-18T09:11:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "245630d6d188",
+   "title": "박채근 피클 대표 \"에이전틱 AI 시대 골든타임은 수개월...국민 사용력 ...",
+   "url": "https://www.etoday.co.kr/news/view/2662779",
+   "source": "etoday.co.kr",
+   "published": "2026-12-18T09:10:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "50ea03235afe",
+   "title": "첫발 뗀 '모두의 AI', 이용자 붙잡을 수 있을까",
+   "url": "https://www.sisaweek.com/news/articleView.html?idxno=239632",
+   "source": "sisaweek.com",
+   "published": "2026-12-18T08:58:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "31a206305438",
+   "title": "행안부 ‘AI 정부 실험실’ 해킹…“유출된 개발과제에 개인정보 없어”",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03936006645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "edaily.co.kr",
+   "published": "2026-12-18T08:56:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "4a2eea4f8be3",
+   "title": "배경훈 부총리 \"에이전틱 AI 시대 골든타임 놓쳐선 안 돼\"…정부, 2027년...",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
+   "source": "aitimes.kr",
+   "published": "2026-12-18T08:44:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e8cf9f33ed6a",
+   "title": "챗GPT 쓰고 마라탕 즐겨 먹더니…고사리·도시락 밀려났다",
+   "url": "https://www.hankyung.com/article/2026121895501",
+   "source": "hankyung.com",
+   "published": "2026-12-18T08:41:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "7f3d3c2cd9ab",
+   "title": "애니플러스, 국내 웹툰 IP·제작사 15곳과 AI 애니메이션 공동 제작",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/18/PG2KLS4FFJGNFNBCTLCTK24AWM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "source": "biz.chosun.com",
+   "published": "2026-12-18T08:22:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "08daaaf7bd09",
+   "title": "'챗GPT' 등 AI 구독료도 장바구니 물가에 포함",
+   "url": "https://www.ddaily.co.kr/page/view/2026121817120859183",
+   "source": "ddaily.co.kr",
+   "published": "2026-12-18T08:20:00+00:00",
+   "tag": "할인",
+   "lang": "ko"
+  },
+  {
+   "id": "479e21290fc4",
+   "title": "‘모두의 AI’ 일단 수백만명 관심은 끌었다…어엿한 ‘국민 비서’ 될...",
+   "url": "https://biz.heraldcorp.com/article/10974308?ref=naver",
+   "source": "biz.heraldcorp.com",
+   "published": "2026-12-18T08:17:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "3e91805bfbb3",
+   "title": "AI 매일 쓰는데, 의심하는 법 안 가르치는 학교",
+   "url": "https://www.sidae.com/article/2026121815050975784",
+   "source": "sidae.com",
+   "published": "2026-12-18T08:16:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "4f97b640c663",
+   "title": "[이슈] '일하는 AI' 골든타임…피클 \"격차 1년 내 10배, 국산 모델·표준...",
+   "url": "http://www.paxetv.com/news/articleView.html?idxno=289821",
+   "source": "paxetv.com",
+   "published": "2026-12-18T08:16:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "593d1ff81089",
+   "title": "정읍시, AI 활용 농경지 맞춤형 비료 사용 상담 운영",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1110268",
+   "source": "discoverynews.kr",
+   "published": "2026-12-18T08:16:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e0af49bb885a",
+   "title": "배경훈 \"여러 나라가 '모두의 AI' 주목\"…국산 AI 수출 모색",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=889779",
+   "source": "gokorea.kr",
+   "published": "2026-12-18T08:14:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "50be5869c2ad",
+   "title": "AI 에이전트 시대 개막...네카오·정부 VS 빅테크 AI, '경쟁 예고'",
+   "url": "https://www.g-enews.com/view.php?ud=2026121809020096593d7a510102_1",
+   "source": "g-enews.com",
+   "published": "2026-12-18T08:14:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "7502471d1fc4",
+   "title": "라이나생명, AI 비서 '피클'과 협력…보험 서비스 채널 다변화",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907368",
+   "source": "newsworks.co.kr",
+   "published": "2026-12-18T07:58:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "74b3f2afffe9",
+   "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+   "source": "AI타임스",
+   "published": "2026-12-18T07:56:50+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "ce579cd142e8",
+   "title": "금융위, 내년 정책금융 260.5조 공급…AI 등 5대 중점분야에 160조원",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723868",
+   "source": "digitaltoday.co.kr",
+   "published": "2026-12-18T07:52:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "5efb64de3e94",
+   "title": "[박찬현의 횡설종설(橫設從設)] 당신의 인공지능 비서는 진보입니까, 보...",
+   "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526684",
+   "source": "ilyoseoul.co.kr",
+   "published": "2026-12-18T07:52:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "6262abaf4acf",
+   "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+   "source": "AI타임스",
+   "published": "2026-12-18T07:47:10+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "f585c125ef4a",
+   "title": "마이크로소프트, 코파일럿 성장세 둔화…기업용 AI 시장 주도권 경쟁 격...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=852885",
+   "source": "jemin.com",
+   "published": "2026-12-18T07:46:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "63f5ca732dc4",
+   "title": "전화·쇼핑·업무까지 대신하는 AI…비서 시장 선점 경쟁 본격화",
+   "url": "http://www.dailypop.kr/news/articleView.html?idxno=105955",
+   "source": "dailypop.kr",
+   "published": "2026-12-18T07:40:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "513bafc70b19",
+   "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 걸리던 분석도 수분 만에",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
+   "source": "AI타임스",
+   "published": "2026-12-18T07:38:31+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "7f4ebb8cf4e6",
+   "title": "검색 AI 퍼플렉시티도 코딩 에이전트 시장 가세",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003761",
+   "source": "it.chosun.com",
+   "published": "2026-12-18T07:36:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "c7b0bee80ae9",
+   "title": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
+   "source": "AI타임스",
+   "published": "2026-12-18T07:31:32+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "bebf04649443",
+   "title": "[포토] 오픈AI 첫 팝업스토어 '닷생본부' 운영···챗GPT '닷츠' 알린다",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506058",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-18T07:31:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "99db22f19122",
+   "title": "[국회는 뭐하지] 청소년국회 18일 개최, 국회도서관 美 AI 입법례 소개,...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330587",
+   "source": "pointdaily.co.kr",
+   "published": "2026-12-18T07:26:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "115a7ad7bd6b",
+   "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
+   "source": "AI타임스",
+   "published": "2026-12-18T07:22:43+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "d40a76279fc9",
+   "title": "[포토] 챗GPT '닷츠' 향한 관심",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506055",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-18T07:05:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "43b51ac44589",
+   "title": "AI 안경, 눈앞 장면 분석할 때도 작동 알려야…정부 \"삼성과 협의할 것...",
+   "url": "https://www.newsis.com/view/NISX20261218_0003915019",
+   "source": "newsis.com",
+   "published": "2026-12-18T07:05:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "87168d5609aa",
+   "title": "\"해킹 방어 기술 우리가 제공\"···'결자해지' 나선 AI 빅테크",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506078",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-18T07:00:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "d3e337207f7c",
+   "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+   "source": "AI타임스",
+   "published": "2026-12-18T06:59:49+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "650f2bb5a2cc",
+   "title": "앤트로픽 다니엘라 아모데이, 미국 자수성가 여성 부호 1위...재산 43조원",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218624",
+   "source": "AI타임스",
+   "published": "2026-12-18T06:54:25+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "c03674c6e891",
+   "title": "[포토] 챗GPT AI 에이전트 '닷츠'",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506054",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-18T06:52:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "5e7966d7063a",
+   "title": "과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+   "source": "AI타임스",
+   "published": "2026-12-18T06:50:15+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "1cb4ef9ee0d0",
+   "title": "부산대, AI 에듀테크 서밋 개최…국내외 교육 전문가 600여 명 참여",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=96135",
+   "source": "inthenews.co.kr",
+   "published": "2026-12-18T06:50:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "3cde140401f2",
+   "title": "국립목포대, '챗GPT·클로드 실습'... 농업인 AI 교육 실시",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520616",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-18T06:50:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "533cc068fa8a",
+   "title": "캐릭터닷AI, 200억 더 제시한 중국계 업체에 매각 거부...개인정보 유출 차단",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218623",
+   "source": "AI타임스",
+   "published": "2026-12-18T06:49:49+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "d52e60c15107",
+   "title": "‘AI 끄기’ 버튼 만든 어도비…NYT 포토샵 금지령이 결정적? [팩플]",
+   "url": "https://www.joongang.co.kr/article/25488842",
+   "source": "joongang.co.kr",
+   "published": "2026-12-18T06:43:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "d952787a43de",
+   "title": "[포토] 챗GPT '닷츠'가 알아본 소형 밥솥",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506053",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-18T06:39:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "72cb971becad",
+   "title": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218621",
+   "source": "AI타임스",
+   "published": "2026-12-18T06:35:21+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "eb9ee0a765d7",
+   "title": "'그록' 이용자 사망으로 머스크 피소...도박 중독·안전장치 쟁점",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218616",
+   "source": "AI타임스",
+   "published": "2026-12-18T06:31:40+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e0dde7e7f36b",
+   "title": "[포토] 오픈AI가 선보인 챗GPT '닷츠'",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506052",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-18T06:26:00+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "f13e304bd8bc",
+   "title": "대출·채용에 AI 쓰면 알려야…'AI기본법' 제도 개선안 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218615",
+   "source": "AI타임스",
+   "published": "2026-12-18T06:21:47+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "33919ffa8246",
+   "title": "클로드, 두 달 만에 생물학 가설 수만건 발굴...검증에 최대 1340억 지원",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218611",
+   "source": "AI타임스",
+   "published": "2026-12-18T06:15:35+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "0ba407d02222",
+   "title": "[포토] 귀여움 넘치는 챗GPT '닷츠'",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506050",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-18T06:13:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e38caa34b9f7",
+   "title": "[포토] 오픈AI 첫 팝업스토어 '닷생본부'",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506049",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-18T06:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "46b1b8e704ba",
+   "title": "메타, 내년 상반기 기업용 '뮤즈' 출시 추진...오픈AI·MS와 경쟁",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218602",
+   "source": "AI타임스",
+   "published": "2026-12-18T05:55:41+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "8aa8fe106443",
+   "title": "정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218601",
+   "source": "AI타임스",
+   "published": "2026-12-18T05:49:35+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "597651afc720",
+   "title": "AI 구독료도 '소비자물가지수'에 반영…국가데이터처, 5년 만에 개편",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218612",
+   "source": "AI타임스",
+   "published": "2026-12-18T05:47:30+00:00",
+   "tag": "할인",
+   "lang": "ko"
+  },
+  {
+   "id": "c24ed5eb1f05",
+   "title": "KAIST 박진호 교수, 사라진 '바미안 대석불' K-AI로 복원...홍콩서 전시",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218608",
+   "source": "AI타임스",
+   "published": "2026-12-18T05:46:34+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "3a0d4a3d29df",
+   "title": "LS일렉트릭, AIDC용 '반도체 변압기' 미국 특허…북미 직류 시장 정조준",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218607",
+   "source": "AI타임스",
+   "published": "2026-12-18T05:43:38+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "2343a177dea7",
+   "title": "채용 한파에도 AI 엔지니어 몸값 상승...미국 중위 연봉 20만달러 돌파",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218605",
+   "source": "AI타임스",
+   "published": "2026-12-18T05:43:13+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
   {
    "id": "8115681795b6",
    "title": "소비자물가 바구니 바뀐다…AI 구독료·밀키트도 물가 조사",
@@ -693,663 +1350,6 @@
    "source": "news1.kr",
    "published": "2026-12-17T21:06:00+00:00",
    "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "2ae894d21ffd",
-   "title": "말 한마디로 ‘만드는’ 사진…2026 AI 사진 기술 결산 김성주의 AI 사진...",
-   "url": "https://www.hani.co.kr/arti/specialsection/esc_section/1292568.html",
-   "source": "hani.co.kr",
-   "published": "2026-12-17T21:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "f2ab333414c8",
-   "title": "금융권 해킹發 블랙 옥토버는 시작일 뿐…\"AI 해킹 시대 기본 보안부터...",
-   "url": "https://www.newsis.com/view/NISX20261217_0003913438",
-   "source": "newsis.com",
-   "published": "2026-12-17T21:00:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "087ad64f6752",
-   "title": "[AI 대격변 2026] 답변 넘어 업무 완결까지…AI 에이전트 시대 개막",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003443",
-   "source": "it.chosun.com",
-   "published": "2026-12-17T21:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "b943ff7a7eb3",
-   "title": "﻿딥시크 '1214'의 귀환 ﻿[정원훈의 AI 트렌드]",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003660",
-   "source": "it.chosun.com",
-   "published": "2026-12-17T21:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "309c84e12d38",
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T20:58:38+00:00",
-   "tag": "보안",
-   "lang": "en"
-  },
-  {
-   "id": "616f9411ea10",
-   "title": "2026 아시아 테크 ‘AI 롤러코스터’… 거품 경계·수출 규제 속 2027년 ...",
-   "url": "https://www.g-enews.com/view.php?ud=2026121720314238420c8c1c064d_1",
-   "source": "g-enews.com",
-   "published": "2026-12-17T20:56:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "f5bb7c120a91",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T20:52:29+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "1150159efa09",
-   "title": "테크빌교육, 인천 신흥중 3학년 전교생 대상 '디지털새싹' AI 교육 성료",
-   "url": "https://www.cstimes.com/news/articleView.html?idxno=732464",
-   "source": "cstimes.com",
-   "published": "2026-12-17T20:16:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "04c47127f667",
-   "title": "\"네 엄마는 사악하고 역겨워\"…18세 소녀 가출 부추긴 '제미나이' 피소",
-   "url": "https://www.news1.kr/world/general-world/6390100",
-   "source": "news1.kr",
-   "published": "2026-12-17T20:10:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8e5b5803db19",
-   "title": "아동 계정 AI 못 끈다던 구글, 10억 달러 내고 꼬리 내렸다",
-   "url": "https://www.seoul.co.kr/news/international/2026/12/18/20261218014006?wlog_tag3=naver",
-   "source": "seoul.co.kr",
-   "published": "2026-12-17T20:04:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "7815db9f6a20",
-   "title": "26년 연속 뿌리 깊은 서비스수지 적자…클라우드·AI ‘기술 적자’ 29%...",
-   "url": "https://www.hani.co.kr/arti/economy/economy_general/1292563.html",
-   "source": "hani.co.kr",
-   "published": "2026-12-17T20:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "9cc216080ca7",
-   "title": "[흑과백⑭] 삼성SDS vs LG CNS…AI·로봇·양자 '신기술' 전쟁",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096019",
-   "source": "shinailbo.co.kr",
-   "published": "2026-12-17T20:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "c235c5e15c41",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T19:55:41+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "96d00759496a",
-   "title": "아동계정 AI 기능 못끄게한 구글, 美서 10억달러 내고 ‘백기’",
-   "url": "https://www.donga.com/news/Inter/article/all/20261218/135222653/2",
-   "source": "donga.com",
-   "published": "2026-12-17T19:34:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "4c1ecd2700a0",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T19:30:32+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "1f91da7f8f70",
-   "title": "[우보세]AI 쇄국정책? 이미 뚫렸다",
-   "url": "https://www.mt.co.kr/opinion/2026/12/18/2026121510493013848",
-   "source": "mt.co.kr",
-   "published": "2026-12-17T19:30:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "826ff95d406e",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "source": "Hugging Face",
-   "published": "2026-12-17T19:24:18+00:00",
-   "tag": "할인",
-   "lang": "en"
-  },
-  {
-   "id": "77b12e47c97a",
-   "title": "결국 '나만의 AI'가 돼야 하는 이유...모두의 AI 써보니 아쉬운 '고객 경...",
-   "url": "https://www.newsverse.kr/news/articleView.html?idxno=12276",
-   "source": "newsverse.kr",
-   "published": "2026-12-17T19:18:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "dc804eb1f524",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T18:55:47+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "aaef22def780",
-   "title": "AI 악용 쇼핑 사기 기승…피해 의심 금액 75% 급증",
-   "url": "https://www.koreadaily.com/article/20261217105104137",
-   "source": "koreadaily.com",
-   "published": "2026-12-17T18:52:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "460b149b75d2",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T18:29:37+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "0354cfa4bcae",
-   "title": "그록, 한 창에선 사망 질문 거절하더니 원래 대화창에선 답했다…머스크...",
-   "url": "https://www.wikitree.co.kr/articles/1184247",
-   "source": "wikitree.co.kr",
-   "published": "2026-12-17T18:12:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "c8e41075ba2c",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T18:09:35+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "6c5f962414b2",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T18:00:31+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "b7179f5afc54",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T18:00:08+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "f4110be563fa",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "source": "Hugging Face",
-   "published": "2026-12-17T17:52:43+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "8a351246812d",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T17:42:57+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "8f0dea07795a",
-   "title": "앤트로픽, AI 인프라 확장에 시장 관심…클로드 성장성과 투자비 부담 ...",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=852635",
-   "source": "jemin.com",
-   "published": "2026-12-17T17:04:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "7379159793ef",
-   "title": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
-   "source": "OpenAI",
-   "published": "2026-12-17T17:00:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "224080d5625f",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "source": "Google",
-   "published": "2026-12-17T17:00:00+00:00",
-   "tag": "출시",
-   "lang": "en"
-  },
-  {
-   "id": "5004236b2894",
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "source": "Google",
-   "published": "2026-12-17T17:00:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "c2e6e3b30e96",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T17:00:00+00:00",
-   "tag": "출시",
-   "lang": "en"
-  },
-  {
-   "id": "7e2c9ae43548",
-   "title": "앤트로픽 ‘클로드로 로그인’ 22개 앱 첫날 지원…챗GPT와 달리 요금제...",
-   "url": "https://www.wikitree.co.kr/articles/1184243",
-   "source": "wikitree.co.kr",
-   "published": "2026-12-17T16:40:00+00:00",
-   "tag": "할인",
-   "lang": "ko"
-  },
-  {
-   "id": "e8f023038e2a",
-   "title": "“공격자 대비할 시간 빠르게 줄어… 한국서 AI 보안 인재 1천명 양성”",
-   "url": "https://www.kmib.co.kr/article/20261217502108",
-   "source": "kmib.co.kr",
-   "published": "2026-12-17T16:35:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "333c7b70f564",
-   "title": "아동 계정에 ‘AI 챗봇’ 무단 적용했다가 구글, 美정부와 10억弗 합의…...",
-   "url": "https://www.kmib.co.kr/article/20261217502102",
-   "source": "kmib.co.kr",
-   "published": "2026-12-17T16:34:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "ca20efb878d4",
-   "title": "[사설] 시작부터 혼선 ‘모두의 AI’, 신뢰·경쟁력 확보 우선돼야",
-   "url": "https://www.kmib.co.kr/article/20261217502069",
-   "source": "kmib.co.kr",
-   "published": "2026-12-17T16:12:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "0f62e5857677",
-   "title": "쫓아내고 쫓겨나고… AI 비서 플랫폼 쟁탈전",
-   "url": "https://www.chosun.com/economy/tech_it/2026/12/18/Y5K6ZKEUXNGF7BOEPJMD6DQUZQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "source": "chosun.com",
-   "published": "2026-12-17T15:35:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "2f2e266c2cb7",
-   "title": "아동 계정에 AI 챗봇… 구글, 1.3조원 벌금 물어",
-   "url": "https://www.chosun.com/economy/tech_it/2026/12/18/L6I7SPOWGZDNRHTYJABQSIR4VQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "source": "chosun.com",
-   "published": "2026-12-17T15:35:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "26ed90e0c5bc",
-   "title": "AI해킹 전면전 나선 오픈AI “한국 보안인력 1000명 양성”",
-   "url": "https://www.donga.com/news/Economy/article/all/20261217/135221469/2",
-   "source": "donga.com",
-   "published": "2026-12-17T15:31:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "dd7959584f00",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T15:21:16+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "171a3dfe072e",
-   "title": "[사설] 세금으로 키운 ‘모두의 AI’, 특정 진영 나팔수 돼선 안 된다",
-   "url": "https://www.joongang.co.kr/article/25488675",
-   "source": "joongang.co.kr",
-   "published": "2026-12-17T15:21:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "ecb4bf404827",
-   "title": "귀뚜라미, AI 숏폼 챌린지 900여 편 접수… AI 난방 기술로 브랜드 경쟁...",
-   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364616",
-   "source": "biztribune.co.kr",
-   "published": "2026-12-17T15:06:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "0ff42a493e77",
-   "title": "2027년, AI 대폭발의 해?…앤트로픽도 일론 머스크도 \"10배의 충격\"",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723441",
-   "source": "digitaltoday.co.kr",
-   "published": "2026-12-17T15:06:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "0c993d03a0f1",
-   "title": "대국민 AI '모두의 AI'에 민간 에이전트 '피클' 붙이나…배경훈 부총리...",
-   "url": "https://platum.kr/archives/301564",
-   "source": "platum.kr",
-   "published": "2026-12-17T15:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "23319919d641",
-   "title": "AI 에이전트 홍수 시대, 당신에게 필요한 AI는?",
-   "url": "https://byline.network/?p=9004111222632392",
-   "source": "byline.network",
-   "published": "2026-12-17T15:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "120c51472f8b",
-   "title": "팀스파르타, 사람 중심 AI 전환 다룬 ‘HRD·AX 커넥티드 2027’ 성료",
-   "url": "https://zdnet.co.kr/view/?no=20261217235921",
-   "source": "zdnet.co.kr",
-   "published": "2026-12-17T15:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "d5942b39bff0",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T14:49:19+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "6a4131916ed7",
-   "title": "구글 모회사 알파벳, 저점 반등 주목…AI 투자 성과가 주가 회복의 열쇠",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=852614",
-   "source": "jemin.com",
-   "published": "2026-12-17T14:32:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "37aec233da59",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "source": "TechCrunch",
-   "published": "2026-12-17T14:30:22+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "f585c5791cb6",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T14:24:20+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "681d71e04ef9",
-   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...러트닉 청문회·마이크론 실적...",
-   "url": "https://www.newspim.com/news/view/20261217001393",
-   "source": "newspim.com",
-   "published": "2026-12-17T14:23:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "e77f8e1247a5",
-   "title": "미국 법무부도 뚫렸다…AI 해킹 도구 '아르텍스'에 긴급통신 시스템 침...",
-   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
-   "source": "dailysecu.com",
-   "published": "2026-12-17T14:22:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "88f2ae8eefce",
-   "title": "AI 보안 도입 시급성 96%… 현장 활용은 26%에 그쳐",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3458557",
-   "source": "newscj.com",
-   "published": "2026-12-17T14:18:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "7da857dbc575",
-   "title": "정의선의 2027년 승부수…현대차그룹, 車 원가혁신에 제조 AI 결합",
-   "url": "https://sateconomy.co.kr/news/view/1065601260205460",
-   "source": "sateconomy.co.kr",
-   "published": "2026-12-17T14:10:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "c4b0537d737b",
-   "title": "What artists taught us about creative tools in 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "source": "Google",
-   "published": "2026-12-17T14:00:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "32b06cbdf349",
-   "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 공개…48시간 만 제로데이 1...",
-   "url": "https://www.cnet.co.kr/view/?no=20261217225645",
-   "source": "cnet.co.kr",
-   "published": "2026-12-17T14:00:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "d04393d61465",
-   "title": "AI 해킹 AI로 막는다…\"보안 정책 대전환해야\"",
-   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261217224931vEl",
-   "source": "yonhapnewstv.co.kr",
-   "published": "2026-12-17T13:50:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "f312f2941b1c",
-   "title": "구글, 사이버보안 특화 AI 공개…브라우저 기반 취약점 140건 발견",
-   "url": "https://www.dailyt.co.kr/article/view/dlt202612170014",
-   "source": "dailyt.co.kr",
-   "published": "2026-12-17T13:42:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "1f7d5e9a74bd",
-   "title": "KB·신한·하나·우리은행 모두 뚫렸다…AI 공격에 금융권 보안 비상",
-   "url": "https://www.gokorea.kr/news/articleView.html?idxno=889642",
-   "source": "gokorea.kr",
-   "published": "2026-12-17T12:16:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "55643de1e51d",
-   "title": "구글, 한 달 만에 입장 뒤집고 10억 달러 합의…학교에 ‘AI 없는 검색’...",
-   "url": "https://www.wikitree.co.kr/articles/1184217",
-   "source": "wikitree.co.kr",
-   "published": "2026-12-17T12:08:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "e14d2e52c566",
-   "title": "유메타랩, 운세 산업에 AI 기술 접목…‘호리AI’ 출시 10개월 만에 매출...",
-   "url": "https://www.venturesquare.net/1138376/",
-   "source": "venturesquare.net",
-   "published": "2026-12-17T12:05:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "94a369a89e20",
-   "title": "앤트로픽, 머코어 해킹 여파에 협업 중단설…AI 학습 데이터 공급망 비...",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=852604",
-   "source": "jemin.com",
-   "published": "2026-12-17T11:50:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "be4f3e702404",
-   "title": "[미디어포커스] 구글, 차세대 보안AI '제미나이 티타늄' 출시…사이버 ...",
-   "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568722",
-   "source": "idaegu.co.kr",
-   "published": "2026-12-17T11:44:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "ec7ab52d85d4",
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T11:30:39+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "68a637daa603",
-   "title": "\"엄마아빠 신고하고 가출해\" 제미나이의 조언",
-   "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001404_37004.html",
-   "source": "imnews.imbc.com",
-   "published": "2026-12-17T11:28:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "a245cadfad86",
-   "title": "오픈AI, 한국 보안인재 1000명 키운다",
-   "url": "https://www.khan.co.kr/article/202612172022005",
-   "source": "khan.co.kr",
-   "published": "2026-12-17T11:22:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "fc4f559e6259",
-   "title": "AI 활용 데이터 보도 탁월…‘역차별’ 주장의 실체 후속 검증 아쉬움[...",
-   "url": "https://www.khan.co.kr/article/202612172011005",
-   "source": "khan.co.kr",
-   "published": "2026-12-17T11:11:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "5a346a51a214",
-   "title": "AI·암호화폐에 양자컴까지…프랭클린템플턴이 꼽은 '21세기 게임체인저...",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723405",
-   "source": "digitaltoday.co.kr",
-   "published": "2026-12-17T11:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "93db1752acb8",
-   "title": "앤트로픽 \"AI, 실업률은 그대로..신입 채용부터 감소\"",
-   "url": "https://www.dizzotv.com/site/data/html_dir/2026/12/17/2026121780176.html",
-   "source": "dizzotv.com",
-   "published": "2026-12-17T10:40:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "21990d079575",
-   "title": "She Made $120 Million on OnlyFans. Will A.I. Take Her Job?",
-   "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?partner=naver",
-   "source": "nytimes.com",
-   "published": "2026-12-17T10:03:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "e4d30333579b",
-   "title": "How A.I. Is Speeding Up the Hunt for New Factory Sites",
-   "url": "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html?partner=naver",
-   "source": "nytimes.com",
-   "published": "2026-12-17T10:02:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "0fcd2c1542d9",
-   "title": "카카오도 AI 에이전트 경쟁 가세…신규 브랜드명 '하츠' 검토",
-   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632372",
-   "source": "mdtoday.co.kr",
-   "published": "2026-12-17T09:56:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "1f5a863cb03b",
-   "title": "테크타카, 챗GPT·클로드에 풀필먼트 서비스 ‘아르고’ 연동…대화로 ...",
-   "url": "https://byline.network/?p=9004111222632480",
-   "source": "byline.network",
-   "published": "2026-12-17T09:56:00+00:00",
-   "tag": "소식",
    "lang": "ko"
   }
  ]
