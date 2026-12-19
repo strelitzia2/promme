@@ -1,7 +1,142 @@
 {
- "updated_at": "2026-12-19T09:24:02+00:00",
+ "updated_at": "2026-12-19T17:10:31+00:00",
  "count": 150,
  "items": [
+  {
+   "id": "5a3ed6890384",
+   "title": "앤트로픽, AI 자기개발에 제동…차세대 클로드 연구 기능 제한",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98226",
+   "source": "thefairnews.co.kr",
+   "published": "2026-12-19T15:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "607ad0fd280f",
+   "title": "구글·삼성전자 손잡은 와비파커, AI 안경 출하 개시…메타 독주에 도전...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=853350",
+   "source": "jemin.com",
+   "published": "2026-12-19T14:08:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "ed8e0e9d320f",
+   "title": "\"내 비번도 위험할까?\"…화면 안 보이는데 손동작만 보고 맞힌 AI",
+   "url": "https://www.ikbc.co.kr/article/view/kbc202612190041",
+   "source": "ikbc.co.kr",
+   "published": "2026-12-19T13:49:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "600c245b7ac5",
+   "title": "챗GPT 포 마케팅, 캠페인 1~2시간이 10분으로…다만 타불라 후기일 뿐 검...",
+   "url": "https://www.wikitree.co.kr/articles/1184692",
+   "source": "wikitree.co.kr",
+   "published": "2026-12-19T13:40:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "312136b09291",
+   "title": "구글, 새 AI 모델 '제미나이 헬륨' 공개…처리 속도 높이고 무료 버전에...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94102",
+   "source": "worktoday.co.kr",
+   "published": "2026-12-19T12:42:00+00:00",
+   "tag": "할인",
+   "lang": "ko"
+  },
+  {
+   "id": "fdb1c5e75425",
+   "title": "앤트로픽, 차기 클로드로 AI 만드는 연구 막는다…속도 조절 나섰다",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=853315",
+   "source": "jemin.com",
+   "published": "2026-12-19T11:56:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "dd40580a3b27",
+   "title": "“진작 살 걸” 한 달 새 66%나 급등…앤트로픽에 서학개미 무려 1조 베...",
+   "url": "https://biz.heraldcorp.com/article/10974104?ref=naver",
+   "source": "biz.heraldcorp.com",
+   "published": "2026-12-19T11:40:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "6221770d093a",
+   "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+   "source": "AI타임스",
+   "published": "2026-12-19T11:22:01+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "4b2813376621",
+   "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+   "source": "AI타임스",
+   "published": "2026-12-19T11:05:35+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "0337ad4fb75d",
+   "title": "[AI 예측] 앤트로픽 2조 달러 돌파…연내 2.5조 달러 확률 22%, 18%p↑",
+   "url": "http://coinreaders.com/279994",
+   "source": "coinreaders.com",
+   "published": "2026-12-19T10:34:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e317cceb3ffd",
+   "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
+   "source": "AI타임스",
+   "published": "2026-12-19T10:25:56+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "b91ebff396a2",
+   "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+   "source": "AI타임스",
+   "published": "2026-12-19T10:20:00+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "f6bdbeec4e66",
+   "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+   "source": "AI타임스",
+   "published": "2026-12-19T10:02:40+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "b44df9e33530",
+   "title": "與 조계원 \"'모두의 AI', 진보와 보수 가르는 도구 아냐\"",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990124.html",
+   "source": "news.tvchosun.com",
+   "published": "2026-12-19T10:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "49d8633e5713",
+   "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+   "source": "AI타임스",
+   "published": "2026-12-19T09:31:38+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
   {
    "id": "d4274e48a89b",
    "title": "앤트로픽 주가 12.78% 상승 사상 최고가…나스닥100 편입 앞두고 155달러...",
@@ -1214,141 +1349,6 @@
    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723868",
    "source": "digitaltoday.co.kr",
    "published": "2026-12-18T07:52:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "5efb64de3e94",
-   "title": "[박찬현의 횡설종설(橫設從設)] 당신의 인공지능 비서는 진보입니까, 보...",
-   "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526684",
-   "source": "ilyoseoul.co.kr",
-   "published": "2026-12-18T07:52:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "6262abaf4acf",
-   "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
-   "source": "AI타임스",
-   "published": "2026-12-18T07:47:10+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "f585c125ef4a",
-   "title": "마이크로소프트, 코파일럿 성장세 둔화…기업용 AI 시장 주도권 경쟁 격...",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=852885",
-   "source": "jemin.com",
-   "published": "2026-12-18T07:46:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "63f5ca732dc4",
-   "title": "전화·쇼핑·업무까지 대신하는 AI…비서 시장 선점 경쟁 본격화",
-   "url": "http://www.dailypop.kr/news/articleView.html?idxno=105955",
-   "source": "dailypop.kr",
-   "published": "2026-12-18T07:40:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "513bafc70b19",
-   "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 걸리던 분석도 수분 만에",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
-   "source": "AI타임스",
-   "published": "2026-12-18T07:38:31+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "7f4ebb8cf4e6",
-   "title": "검색 AI 퍼플렉시티도 코딩 에이전트 시장 가세",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003761",
-   "source": "it.chosun.com",
-   "published": "2026-12-18T07:36:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "c7b0bee80ae9",
-   "title": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
-   "source": "AI타임스",
-   "published": "2026-12-18T07:31:32+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "bebf04649443",
-   "title": "[포토] 오픈AI 첫 팝업스토어 '닷생본부' 운영···챗GPT '닷츠' 알린다",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506058",
-   "source": "enewstoday.co.kr",
-   "published": "2026-12-18T07:31:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "99db22f19122",
-   "title": "[국회는 뭐하지] 청소년국회 18일 개최, 국회도서관 美 AI 입법례 소개,...",
-   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330587",
-   "source": "pointdaily.co.kr",
-   "published": "2026-12-18T07:26:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "115a7ad7bd6b",
-   "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
-   "source": "AI타임스",
-   "published": "2026-12-18T07:22:43+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "d40a76279fc9",
-   "title": "[포토] 챗GPT '닷츠' 향한 관심",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506055",
-   "source": "enewstoday.co.kr",
-   "published": "2026-12-18T07:05:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "43b51ac44589",
-   "title": "AI 안경, 눈앞 장면 분석할 때도 작동 알려야…정부 \"삼성과 협의할 것...",
-   "url": "https://www.newsis.com/view/NISX20261218_0003915019",
-   "source": "newsis.com",
-   "published": "2026-12-18T07:05:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "87168d5609aa",
-   "title": "\"해킹 방어 기술 우리가 제공\"···'결자해지' 나선 AI 빅테크",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506078",
-   "source": "enewstoday.co.kr",
-   "published": "2026-12-18T07:00:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "d3e337207f7c",
-   "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218620",
-   "source": "AI타임스",
-   "published": "2026-12-18T06:59:49+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "650f2bb5a2cc",
-   "title": "앤트로픽 다니엘라 아모데이, 미국 자수성가 여성 부호 1위...재산 43조원",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218624",
-   "source": "AI타임스",
-   "published": "2026-12-18T06:54:25+00:00",
    "tag": "소식",
    "lang": "ko"
   }
