@@ -1,7 +1,574 @@
 {
- "updated_at": "2026-12-21T10:50:33+00:00",
+ "updated_at": "2026-12-21T21:08:56+00:00",
  "count": 150,
  "items": [
+  {
+   "id": "6bda73d3b1c4",
+   "title": "\"해커 잡으려다 해커 손에\"…韓 금융권 6만7000명 정보 턴 AI '아르텍스'",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01846646645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "edaily.co.kr",
+   "published": "2026-12-21T21:05:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "4dc675fbfb4b",
+   "title": "\"AI 비서에 지갑은 못 맡겨\"…에이전트 시장 확대 '장벽'",
+   "url": "https://news.mtn.co.kr/article/2026122111472198137",
+   "source": "news.mtn.co.kr",
+   "published": "2026-12-21T21:02:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e2f53441154f",
+   "title": "\"재고 있나요?\" AI 비서 약국 문의쇄도…약사회 대책보니",
+   "url": "https://www.dailypharm.com/user/news/345959?REFERER=NP",
+   "source": "dailypharm.com",
+   "published": "2026-12-21T21:02:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "83d0ad1c1a94",
+   "title": "생성형 AI로 FDA 뚫었다⋯ K바이오, ‘인허가 혁신’ 시급",
+   "url": "https://www.viva100.com/article/20261221500840",
+   "source": "viva100.com",
+   "published": "2026-12-21T21:02:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "a86d475fddce",
+   "title": "안경·반지·목걸이로 분화하는 AI⋯스마트폰은 '개인 허브'로 진화",
+   "url": "http://www.inews24.com/view/9990502",
+   "source": "inews24.com",
+   "published": "2026-12-21T21:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "eb846109a16a",
+   "title": "애플워치에 몰려드는 AI 비서…오픈AI·그록·클로드까지",
+   "url": "http://www.inews24.com/view/9990606",
+   "source": "inews24.com",
+   "published": "2026-12-21T21:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "a51c77c899e4",
+   "title": "미국인 3명 중 2명 ‘AI 비서’ 쓴다…내년 앱 670만개 쏟아져",
+   "url": "https://www.dt.co.kr/article/12101750?ref=naver",
+   "source": "dt.co.kr",
+   "published": "2026-12-21T21:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "3ac5feb4c612",
+   "title": "미·중 AI 빗장 잠그기와 한국의 전략적 과제 [이승현의 AI 네이티브]",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003879",
+   "source": "it.chosun.com",
+   "published": "2026-12-21T21:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "9ffffbd52cbc",
+   "title": "中 겨냥한 앤트로픽, 클로드에 빗장…韓 독자 AI 개발도 불똥 튀나",
+   "url": "https://www.newsis.com/view/NISX20261221_0003917993",
+   "source": "newsis.com",
+   "published": "2026-12-21T21:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "5ba74c244c41",
+   "title": "갤럭시폰서 \"헤이 챗GPT\" 부른다…삼성-오픈AI AI동맹 넓어질까",
+   "url": "https://www.newsis.com/view/NISX20261221_0003918029",
+   "source": "newsis.com",
+   "published": "2026-12-21T21:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "bf69b5794d3c",
+   "title": "앤트로픽, 클로드 오푸스·소넷 5.6 출시…가격 동결, AI 사전 훈련 연구...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122205581267642",
+   "source": "ddaily.co.kr",
+   "published": "2026-12-21T20:59:00+00:00",
+   "tag": "할인",
+   "lang": "ko"
+  },
+  {
+   "id": "6ed62c7dba26",
+   "title": "앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218726",
+   "source": "AI타임스",
+   "published": "2026-12-21T20:56:20+00:00",
+   "tag": "할인",
+   "lang": "ko"
+  },
+  {
+   "id": "5b5235242bc0",
+   "title": "“양자 컴퓨터는 아폴로 계획보다 어렵다”… AI·암호화·양자 기술의...",
+   "url": "https://www.g-enews.com/view.php?ud=2026122118202398730c8c1c064d_1",
+   "source": "g-enews.com",
+   "published": "2026-12-21T20:56:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "9a9e7d24ff3a",
+   "title": "오픈AI, 칩 설계·로봇 제어 AI ‘GPT-에이다’ 공개…선별 기업에 우선...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122205535150453",
+   "source": "ddaily.co.kr",
+   "published": "2026-12-21T20:54:00+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "ebacdf625a00",
+   "title": "[핫이슈] 앤스로픽, 클로드 5.6 내놓으며 외부 사전학습 연구 차단…자...",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=95543",
+   "source": "the-today.com",
+   "published": "2026-12-21T20:40:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "7ab8a6578950",
+   "title": "농구하러 갔다가 AI 주식 샀다…‘2300조 기업’에 투자한 NBA 스타",
+   "url": "https://www.segye.com/newsView/20261217506841?OutUrl=naver",
+   "source": "segye.com",
+   "published": "2026-12-21T20:30:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "803ea778c46d",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T20:14:47+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "36c9f50febe5",
+   "title": "안민석표 경기교육 대전환...폰프리·RAS 이어 'AI wise 학교' 첫 공개",
+   "url": "https://www.ajunews.com/view/20261221231424477",
+   "source": "ajunews.com",
+   "published": "2026-12-21T20:06:00+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "c8e8d8423be5",
+   "title": "[해외칼럼] AI 위험에 인류는 준비됐나",
+   "url": "https://www.sedaily.com/article/20129271?ref=naver",
+   "source": "sedaily.com",
+   "published": "2026-12-21T20:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "27d75431d9ae",
+   "title": "[야고부-한윤조] AI 사다리 걷어차기",
+   "url": "https://www.imaeil.com/page/view/2026122116100328541",
+   "source": "imaeil.com",
+   "published": "2026-12-21T20:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "2cffe452c941",
+   "title": "앤트로픽, '클로드 헌법' 개정·신규 모델 5.6 동시 공개",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450680",
+   "source": "news.einfomax.co.kr",
+   "published": "2026-12-21T19:52:00+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "45aa0c4d286b",
+   "title": "가상 결혼식 올리고 '딸'까지 만든 AI…오픈AI, 실험 모델 긴급 중단 外...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000354213?division=NAVER",
+   "source": "biz.sbs.co.kr",
+   "published": "2026-12-21T19:45:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "8cc8619b7c10",
+   "title": "AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
+   "source": "AI타임스",
+   "published": "2026-12-21T19:42:21+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "ddcc654ba81d",
+   "title": "\"스스로 신뢰를 무너뜨렸다\"… 출판인들이 바라보는 '3대 AI 사태'",
+   "url": "https://www.hankookilbo.com/news/article/A2026121819230003374?did=NA",
+   "source": "hankookilbo.com",
+   "published": "2026-12-21T19:31:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "353ec62059fd",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T19:30:00+00:00",
+   "tag": "출시",
+   "lang": "en"
+  },
+  {
+   "id": "124abd84f52c",
+   "title": "앤스로픽, AI 에이전트 무단 행동 방지·인간 통제 강화…'클로드 헌법...",
+   "url": "https://www.newspim.com/news/view/20261222000034",
+   "source": "newspim.com",
+   "published": "2026-12-21T19:20:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "63e0c3ddb513",
+   "title": "NIA, '생성형 AI 이용 데이터 및 직업 유형별 고용 추이 분석' 발간",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=732830",
+   "source": "cstimes.com",
+   "published": "2026-12-21T19:10:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "054103a3449e",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T18:13:37+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "a1a890e0b687",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "published": "2026-12-21T18:12:39+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "4c66e0b85ebe",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T18:05:35+00:00",
+   "tag": "출시",
+   "lang": "en"
+  },
+  {
+   "id": "50984c0f512d",
+   "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678",
+   "source": "news.einfomax.co.kr",
+   "published": "2026-12-21T17:54:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "5c9f69a45347",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T17:42:29+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "966eb6d0c943",
+   "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682040",
+   "source": "bloter.net",
+   "published": "2026-12-21T17:36:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "7a8a4ea0e6f2",
+   "title": "“대화하듯 노래 찾고 차트 확인” 플로(FLO), 챗GPT(ChatGPT) 플러그인 ...",
+   "url": "https://sports.khan.co.kr/article/202612220210003?pt=nv",
+   "source": "sports.khan.co.kr",
+   "published": "2026-12-21T17:11:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "d7185ea5b9e1",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "published": "2026-12-21T17:08:49+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "a071ba17c675",
+   "title": "OpenAI Adds Five Effort Settings for GPT-6.3 Astra API Developers",
+   "url": "https://econotimes.com/OpenAI-Adds-Five-Effort-Settings-for-GPT-6-3-Astra-API-Developers-1788531",
+   "source": "econotimes.com",
+   "published": "2026-12-21T17:08:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "20c8fe844bd1",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T17:00:00+00:00",
+   "tag": "출시",
+   "lang": "en"
+  },
+  {
+   "id": "83ded02c4e45",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T16:42:11+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "b2314f97e658",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google",
+   "published": "2026-12-21T16:00:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "ab6390ae5200",
+   "title": "아마존, 외부 AI 비서 인스팅트에 첫 문 열었지만 추천만 허용…구매는...",
+   "url": "https://www.wikitree.co.kr/articles/1185180",
+   "source": "wikitree.co.kr",
+   "published": "2026-12-21T15:28:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "8d33b6e7efc6",
+   "title": "방패로 만든 AI, 해킹 ‘창’ 됐다… 넉달 새 90배 폭증",
+   "url": "https://www.kmib.co.kr/article/20261221502490",
+   "source": "kmib.co.kr",
+   "published": "2026-12-21T15:24:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "a199b49860c0",
+   "title": "Is A.I. Affecting the Job Market? More Evidence Points to Yes.",
+   "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?partner=naver",
+   "source": "nytimes.com",
+   "published": "2026-12-21T15:14:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "2bfa370fefb6",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "published": "2026-12-21T15:10:41+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "953e244e9c63",
+   "title": "도서관의 지식자원, AI 도서 추천부터 역사 체험 게임까지",
+   "url": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88902",
+   "source": "ikoreanspirit.com",
+   "published": "2026-12-21T14:58:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "239a2d3d90de",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T14:52:36+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "7c774de2fdb7",
+   "title": "\"챗GPT에 보습크림 물어봤더니…\" AI 4곳이 가장 많이 추천한 1위 상품 ...",
+   "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93341",
+   "source": "woodkorea.co.kr",
+   "published": "2026-12-21T14:40:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "bc70442d24cc",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T14:34:10+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "2b7a0375e8ec",
+   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 2% 상승·대중 수출...",
+   "url": "https://www.newspim.com/news/view/20261221001233",
+   "source": "newspim.com",
+   "published": "2026-12-21T14:29:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "a9446e2d65b7",
+   "title": "[조홍식의세계속으로] AI 시대 미국 권력의 세 단계",
+   "url": "https://www.segye.com/newsView/20261221513554?OutUrl=naver",
+   "source": "segye.com",
+   "published": "2026-12-21T14:29:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "fd5927ff5558",
+   "title": "레드햇 오픈시프트 15년…자동화 4세대 넘어 AI 운영 5세대로",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682036",
+   "source": "bloter.net",
+   "published": "2026-12-21T14:19:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "6c6bf9729b70",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "published": "2026-12-21T14:00:00+00:00",
+   "tag": "출시",
+   "lang": "en"
+  },
+  {
+   "id": "28ce2bad1c65",
+   "title": "[마켓인사이드] 구글, 제미나이 헬륨 앞세워 AI 주도권 강화…알파벳 주...",
+   "url": "https://www.news2day.co.kr/article/20261221500345",
+   "source": "news2day.co.kr",
+   "published": "2026-12-21T13:44:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "985c38e6b374",
+   "title": "AI가 우리 회사 홈페이지 인용해도 추천은 안 한다…브랜딥, AI 답변 180...",
+   "url": "https://www.venturesquare.net/1139040/",
+   "source": "venturesquare.net",
+   "published": "2026-12-21T13:43:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "4e32d38167d8",
+   "title": "삼성, 화면 달린 AI 안경 ‘Haean’ 내년 10월 목표…출하 96%는 화면 없...",
+   "url": "https://www.wikitree.co.kr/articles/1185170",
+   "source": "wikitree.co.kr",
+   "published": "2026-12-21T13:42:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "59fd6b4225ec",
+   "title": "AI윤리교육실천위원회 최재용 위원장, AI윤리실천강사 대상 'AI 윤리 실...",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406468",
+   "source": "fntoday.co.kr",
+   "published": "2026-12-21T13:36:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "8e9ed93b7f42",
+   "title": "[기획] AI 에이전트 시대…기로에 선 카드업",
+   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670438",
+   "source": "kfenews.co.kr",
+   "published": "2026-12-21T13:36:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "5c241e221fe0",
+   "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+   "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html?partner=naver",
+   "source": "nytimes.com",
+   "published": "2026-12-21T13:18:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "e4311be1d105",
+   "title": "앤트로픽 클로드 성능 제한 인정…AI 개발자 구독 해지·이탈 움직임",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306271",
+   "source": "topstarnews.net",
+   "published": "2026-12-21T12:50:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "924818a753c2",
+   "title": "AI 투자비 불어나는 구글…'제미나이 헬륨'으로 운영비 낮춘다",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682032",
+   "source": "bloter.net",
+   "published": "2026-12-21T12:49:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e28c0645ad00",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "source": "The Hacker News",
+   "published": "2026-12-21T12:29:54+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "448dec40e642",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "published": "2026-12-21T12:21:36+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "24b479d036ff",
+   "title": "\"너 GPT 맞아?\"…그렇다는 답변에도 안심할 수 없는 이유",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029649",
+   "source": "cnbnews.com",
+   "published": "2026-12-21T11:42:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "376c0cce7c8a",
+   "title": "우리은행, AI 네이티브 뱅크 전환…핵심 업무에 AI Agent 적용",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3789027",
+   "source": "gukjenews.com",
+   "published": "2026-12-21T11:30:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
   {
    "id": "016f9bc659c3",
    "title": "이지서티, '서울형 강소기업' 선정…AI 개인정보보호 기술 혁신·인재 육...",
@@ -543,6 +1110,24 @@
    "lang": "ko"
   },
   {
+   "id": "161319e6b534",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "published": "2026-12-21T06:00:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "f63c4d8b71c5",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "published": "2026-12-21T05:44:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
    "id": "ae1392e51ea4",
    "title": "KT·연세의료원, 의료 데이터 표준화로 '개방형 의료 AI 생태계' 구축",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218698",
@@ -765,591 +1350,6 @@
    "source": "rapportian.com",
    "published": "2026-12-21T00:20:00+00:00",
    "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "a24c30ab31c8",
-   "title": "SK텔레콤 연말연시 멤버십·로밍·AI 전시 혜택 총출동",
-   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087784",
-   "source": "newsclaim.co.kr",
-   "published": "2026-12-21T00:20:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8aaf183b352e",
-   "title": "사티아 나델라 MS CEO \"AI 발전에 보안 균형 붕괴…방어체계 근본부터 바...",
-   "url": "https://zdnet.co.kr/view/?no=20261221085323",
-   "source": "zdnet.co.kr",
-   "published": "2026-12-21T00:06:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "46a6fb954983",
-   "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어...",
-   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
-   "source": "dailysecu.com",
-   "published": "2026-12-21T00:06:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "82a2d5de1bc2",
-   "title": "[서학개미 레이더] 앤트로픽 시총 2조 달러…‘사전학습’ 지원 막는다",
-   "url": "http://coinreaders.com/280146",
-   "source": "coinreaders.com",
-   "published": "2026-12-21T00:04:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "854ed469dd92",
-   "title": "AI 에이전트가 스스로 찾아와 가입하는 시대… 엑스보스가 연 'B2A2C'",
-   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69918",
-   "source": "newsroad.co.kr",
-   "published": "2026-12-21T00:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "ea20b35e32a9",
-   "title": "[김도열의 AI 시대 문화 오디세이]㉓ AI가 이어 쓴 미완성 교향곡과 서울...",
-   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00007&news_seq_no=5235943",
-   "source": "mbn.mk.co.kr",
-   "published": "2026-12-21T00:01:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "b9a4521b6ae9",
-   "title": "[AI리더의 서가] LLMOps에서 AgentOps로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
-   "source": "AI타임스",
-   "published": "2026-12-21T00:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "65b5f357cd91",
-   "title": "SK텔레콤, 연말 고객 혜택 확대…외식·로밍 할인부터 AI 체험까지",
-   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448954",
-   "source": "econonews.co.kr",
-   "published": "2026-12-21T00:00:00+00:00",
-   "tag": "할인",
-   "lang": "ko"
-  },
-  {
-   "id": "5969446e2ef2",
-   "title": "대기업 보안망 줄줄이 뚫려…황정아, AI 화이트해커법 추진",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787965",
-   "source": "gukjenews.com",
-   "published": "2026-12-21T00:00:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "45772a1af5bf",
-   "title": "한국AI통신 운영사 팀러너스, AI 에이전트용 통신 서비스로 ISO/IEC 27001 인...",
-   "url": "https://www.itbiznews.com/news/articleView.html?idxno=235258",
-   "source": "itbiznews.com",
-   "published": "2026-12-21T00:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "3df307a948be",
-   "title": "블루파머스, 소상공인 대상 ‘AI 미디어 콘텐츠’ 서비스 출시",
-   "url": "https://www.hankookilbo.com/news/article/A2026121813540004549?did=NA",
-   "source": "hankookilbo.com",
-   "published": "2026-12-21T00:00:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "02fa507fed48",
-   "title": "소풍커넥트, 대구 창업 도전자 대상 AI 기반 사업화 지원",
-   "url": "http://www.beyondpost.co.kr/view.php?ud=20261221085609732446a9e4dd7f_30",
-   "source": "beyondpost.co.kr",
-   "published": "2026-12-20T23:58:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "38e9c679541c",
-   "title": "지란지교소프트, 생성형 AI 정보 유출 방지 'AX필터 2.0' 조달청 등록",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301463",
-   "source": "datanet.co.kr",
-   "published": "2026-12-20T23:46:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "3d6dd0b4543c",
-   "title": "삼성SDS 새 엔진, AI 보안…영업이익 1조 시대",
-   "url": "http://www.datanews.co.kr/news/article.html?no=148249",
-   "source": "datanews.co.kr",
-   "published": "2026-12-20T23:44:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "3dba7ca04838",
-   "title": "소풍커넥트, 대구 창업 도전자 9개 팀 AI 제품 고도화·시장 검증 지원",
-   "url": "https://www.public25.com/news/articleView.html?idxno=60562",
-   "source": "public25.com",
-   "published": "2026-12-20T23:44:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "59ae4fa66561",
-   "title": "“AI 통제력 잃을 수도..초위험 AI, 국립연구소가 관리해야”",
-   "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63518",
-   "source": "dailycar.co.kr",
-   "published": "2026-12-20T23:42:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8829b077c1bb",
-   "title": "네이버 AI 에이전트 버드 친구 초대로 몸집 키운다",
-   "url": "https://www.econovill.com/news/articleView.html?idxno=761630",
-   "source": "econovill.com",
-   "published": "2026-12-20T23:42:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8044feb527ee",
-   "title": "[아이온의 AI:온] 테슬라 독주에 엔비디아 '연합군' 떴다",
-   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190054.html",
-   "source": "news.tvchosun.com",
-   "published": "2026-12-20T23:37:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "1a8a2fd85907",
-   "title": "\"AI 공격은 초 단위로 진화한다 ··· 'AI SOC' 전환 서둘러야\"",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301458",
-   "source": "datanet.co.kr",
-   "published": "2026-12-20T23:36:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8a2fc92e1163",
-   "title": "[2026 반도체·AI 10대 뉴스] 삼성전자·SK하이닉스 분기 이익 190조···...",
-   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751231",
-   "source": "polinews.co.kr",
-   "published": "2026-12-20T23:30:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "d9bc94ba5c42",
-   "title": "5천피 대신 미장으로…서학개미, 엔비디아·앤트로픽 집중 매수",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008327",
-   "source": "asiatoday.co.kr",
-   "published": "2026-12-20T23:26:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "94f13c72ebf4",
-   "title": "“앤트로픽만 빼고 누구나 OK”…AI 연구 차단에 개발자들 ‘보이콧’",
-   "url": "https://www.kmib.co.kr/article/20261221500103",
-   "source": "kmib.co.kr",
-   "published": "2026-12-20T23:17:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "7e24c0eba266",
-   "title": "[단독] 시험지 절도부터 챗GPT까지… 판결문 4건으로 본 시험 부정행위...",
-   "url": "https://monthly.chosun.com/news/articleView.html?idxno=72385",
-   "source": "monthly.chosun.com",
-   "published": "2026-12-20T23:16:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "26afd8531c60",
-   "title": "나델라 MS CEO \"AI가 사이버 공격 문턱 낮춰…방어 측에 최첨단 AI 먼저 ...",
-   "url": "https://www.ddaily.co.kr/page/view/2026122108114617356",
-   "source": "ddaily.co.kr",
-   "published": "2026-12-20T23:12:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "9b320efa0b7b",
-   "title": "앤트로픽, 차기 오퍼스부터 AI 사전학습 작업 차단…업계 \"권력 집중\" 반...",
-   "url": "https://www.ddaily.co.kr/page/view/2026122108063943696",
-   "source": "ddaily.co.kr",
-   "published": "2026-12-20T23:07:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "4916e47abfef",
-   "title": "JCB, 구글과 'AI 쇼핑' 시스템 개발...상품 선택부터 결제까지 알아서",
-   "url": "https://www.newspim.com/news/view/20261221000038",
-   "source": "newspim.com",
-   "published": "2026-12-20T23:06:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "877d558dc9a0",
-   "title": "앤트로픽, 차기 클로드의 AI 개발 연구 제한…일반 코딩은 허용",
-   "url": "https://www.dailyt.co.kr/article/view/dlt202612190006",
-   "source": "dailyt.co.kr",
-   "published": "2026-12-20T23:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "0e0a3d7fd0c7",
-   "title": "AI 비서부터 집단 해킹까지…2026년 AI 사건들",
-   "url": "https://www.cstimes.com/news/articleView.html?idxno=732589",
-   "source": "cstimes.com",
-   "published": "2026-12-20T23:00:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "ecd73509baf9",
-   "title": "앤트로픽, 클로드 활용한 AI 모델 훈련 차단…빅테크 업계 반발",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450526",
-   "source": "news.einfomax.co.kr",
-   "published": "2026-12-20T23:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "fe6525c9e750",
-   "title": "[오지은 칼럼] 의료진, 환자정보 챗GPT에 입력해도 될까",
-   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248784",
-   "source": "safetimes.co.kr",
-   "published": "2026-12-20T22:58:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "dfc53ea1ae85",
-   "title": "‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [...",
-   "url": "https://www.joongang.co.kr/article/25489325",
-   "source": "joongang.co.kr",
-   "published": "2026-12-20T22:49:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "d1607d27227d",
-   "title": "[AI핫이슈] SW 인터페이스 AI 속으로...'모두의 AI' 시험대",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724009",
-   "source": "digitaltoday.co.kr",
-   "published": "2026-12-20T22:30:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "ac503d4bdd76",
-   "title": "[2026결산①/AI] 버블론 확산...'에이전트 퍼스트' 열기",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724002",
-   "source": "digitaltoday.co.kr",
-   "published": "2026-12-20T22:30:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "154b342e5854",
-   "title": "국가데이터처, AI 구독료 물가 첫 반영·집세 비중 10.52% 확대",
-   "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77568",
-   "source": "newswhoplus.com",
-   "published": "2026-12-20T22:30:00+00:00",
-   "tag": "할인",
-   "lang": "ko"
-  },
-  {
-   "id": "919acfa495b2",
-   "title": "[더벨]인크로스, 연구개발 조직 개편 'AI 신사업 발굴 방점'",
-   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161357361320106063",
-   "source": "thebell.co.kr",
-   "published": "2026-12-20T22:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "1d236f5b80d9",
-   "title": "[더벨][Red & Blue] 노타, 한 달 새 56% 반등…'모두의 AI' 타고 수주 기...",
-   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612180736049700106611",
-   "source": "thebell.co.kr",
-   "published": "2026-12-20T22:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "9fa045393a2c",
-   "title": "구글 AI 빗장 풀리나…피클·네이버도 기회[모닝폰]",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=01279206645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "source": "edaily.co.kr",
-   "published": "2026-12-20T22:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "2c54bb650828",
-   "title": "Korea’s AI for All not for everybody as initiative faces doubts over ru...",
-   "url": "https://www.koreajoongangdaily.com/business/koreas-ai-for-all-not-for-everybody-as-initiative-faces-doubts-over-rushed-rollout-weak-models/13032162",
-   "source": "koreajoongangdaily.com",
-   "published": "2026-12-20T22:00:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "ab0250f5141e",
-   "title": "챗GPT 월렛 재진입에 아마존·네이버·쿠팡 '빗장'…AI 커머스 주도권 전...",
-   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307802",
-   "source": "financialpost.co.kr",
-   "published": "2026-12-20T21:50:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "bb3ff95e9434",
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "source": "TechCrunch",
-   "published": "2026-12-20T21:48:42+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "398ffbf8cf26",
-   "title": "[AI 청구서] 폰·가전 덮친 칩플레이션…AI 유료화도 딜레마",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003677",
-   "source": "it.chosun.com",
-   "published": "2026-12-20T21:30:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "f1278ca8860b",
-   "title": "\"65세면 버스 무료야?\"…'모두의 AI' 생활밀착형 질문엔 달랐다",
-   "url": "https://www.news1.kr/it-science/cc-newmedia/6392003",
-   "source": "news1.kr",
-   "published": "2026-12-20T21:14:00+00:00",
-   "tag": "할인",
-   "lang": "ko"
-  },
-  {
-   "id": "bf6839663c61",
-   "title": "US Senate passes new chip export controls",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "source": "TechCrunch",
-   "published": "2026-12-20T21:05:06+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "826c38c0c02f",
-   "title": "내년 'AI 과외' 내놓는 아이스크림에듀…승부수 통할까",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008070",
-   "source": "asiatoday.co.kr",
-   "published": "2026-12-20T21:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "d346caa9f141",
-   "title": "질문받던 AI, 이제 먼저 챙기고 일한다…의존도 커진다",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=01095526645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "source": "edaily.co.kr",
-   "published": "2026-12-20T19:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "ca4e49265755",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "source": "TechCrunch",
-   "published": "2026-12-20T17:26:34+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "42f62d9a9131",
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "source": "TechCrunch",
-   "published": "2026-12-20T16:10:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "87ac59f9dfe9",
-   "title": "AI 사이버공격 4개월 새 91배…공포 빠진 글로벌 기업들, 핵심 자료 종이...",
-   "url": "https://www.munhwa.com/article/11640040?ref=naver",
-   "source": "munhwa.com",
-   "published": "2026-12-20T15:55:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "cbe6bdb36dd5",
-   "title": "中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다",
-   "url": "https://www.chosun.com/economy/tech_it/2026/12/21/SROFG66ERFHL7OMPTGHEKTK6OI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "source": "chosun.com",
-   "published": "2026-12-20T15:35:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "b612fb6fed70",
-   "title": "AI가 대신 푼 시험… 맞고 틀린 문제로 ‘AI 흔적’ 찾아낸다",
-   "url": "https://www.donga.com/news/It/article/all/20261220/135232579/2",
-   "source": "donga.com",
-   "published": "2026-12-20T15:32:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "d78c7da3bd4a",
-   "title": "구글, 사무 업무 특화된 AI ‘제미나이 헬륨’ 공개",
-   "url": "https://www.donga.com/news/Economy/article/all/20261220/135233580/2",
-   "source": "donga.com",
-   "published": "2026-12-20T15:31:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "30d9059b02e5",
-   "title": "‘中 추격 막겠다’는 앤트로픽, AI 연구 차단… 기술 독점 지적도",
-   "url": "https://www.kmib.co.kr/article/20261220501310",
-   "source": "kmib.co.kr",
-   "published": "2026-12-20T15:21:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "9a3da56f02af",
-   "title": "[수원대학교 창업지원단 모두의 창업] “스토리텔링 AI 오디스(Odys), ‘...",
-   "url": "https://magazine.hankyung.com/job-joy/article/202612211492d",
-   "source": "magazine.hankyung.com",
-   "published": "2026-12-20T15:18:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "a6201e54641f",
-   "title": "피클·뮤즈 이어 네이버까지…AI 에이전트 경쟁 불붙었다",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515992",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-20T15:10:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "e75f1a97d8d1",
-   "title": "\"요즘 AI 비서가 여행상품을 문의합니다\"…AI에 문 열고 선 긋는 여행업...",
-   "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500927",
-   "source": "traveltimes.co.kr",
-   "published": "2026-12-20T15:10:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "f04593b7a0e9",
-   "title": "해킹 형량 2배 올렸지만, 법정 세울 해커가 없다...전문가들 \"AI 예방·초...",
-   "url": "https://www.ajunews.com/view/20261220150230292",
-   "source": "ajunews.com",
-   "published": "2026-12-20T15:02:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "eb1ce3a54332",
-   "title": "[기자의 눈] '모두의 AI' 보편화의 조건",
-   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94462",
-   "source": "insnews.co.kr",
-   "published": "2026-12-20T15:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "c7b996ba0f1a",
-   "title": "3사 엇비슷한 모두의 AI…“준비 시간 짧아 급하게 출시”",
-   "url": "https://www.joongang.co.kr/article/25489222",
-   "source": "joongang.co.kr",
-   "published": "2026-12-20T15:02:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "9ec41cd7edec",
-   "title": "3분의1 토막 난 AI 토큰값…AI업계, 결국 '광고'로 간다",
-   "url": "https://www.ajunews.com/view/20261220143310226",
-   "source": "ajunews.com",
-   "published": "2026-12-20T15:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "0ebbbd5cf16f",
-   "title": "[미국 특징주] AI 랠리, 숨 고르기인가 붕괴의 서막인가…시총 4.5조달러...",
-   "url": "https://www.newspim.com/news/view/20261220000218",
-   "source": "newspim.com",
-   "published": "2026-12-20T14:42:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "d8ef2985668c",
-   "title": "[데스크에서] 반쪽짜리가 된 ‘모두의 AI’",
-   "url": "https://www.chosun.com/opinion/desk/2026/12/20/JMBWDVIHENBMPFDBE3JMOH5EFU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "source": "chosun.com",
-   "published": "2026-12-20T14:36:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "7634b437d504",
-   "title": "[Tech Insight] \"AI 보안 벤치마크, 엉뚱한 쪽만 평가하고 있다\"",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724010",
-   "source": "digitaltoday.co.kr",
-   "published": "2026-12-20T13:52:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "fe67cad9ea03",
-   "title": "구글, '제미나이 헬륨' 공개…로봇 개발 플랫폼 대폭 강화",
-   "url": "https://www.irobotnews.com/news/articleView.html?idxno=50203",
-   "source": "irobotnews.com",
-   "published": "2026-12-20T13:08:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "004700884a4a",
-   "title": "“이용자 35만 명·매출 30억 원” 유메타랩, ‘호리 AI’ 실적 고공행진",
-   "url": "https://sports.donga.com/economy/article/all/20261220/135234894/1",
-   "source": "sports.donga.com",
-   "published": "2026-12-20T12:14:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "2157112e3ac8",
-   "title": "“새로운 기회” “창작물 인증”…‘AI 시대’ 변화하는 게임업계",
-   "url": "https://www.khan.co.kr/article/202612202111005",
-   "source": "khan.co.kr",
-   "published": "2026-12-20T12:11:00+00:00",
-   "tag": "소식",
    "lang": "ko"
   }
  ]
