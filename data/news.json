@@ -1,7 +1,115 @@
 {
- "updated_at": "2026-12-24T10:38:22+00:00",
+ "updated_at": "2026-12-24T18:54:50+00:00",
  "count": 150,
  "items": [
+  {
+   "id": "5dda321725ab",
+   "title": "머릿속 알 수 없는 ‘어둠의 AI’… 가짜 판례까지 만들고 거짓말",
+   "url": "https://www.kmib.co.kr/article/20261224501810",
+   "source": "kmib.co.kr",
+   "published": "2026-12-24T17:12:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e2ef042477ea",
+   "title": "커지는 ‘AI 디바이드’… 20대 이용률, 60대 11배",
+   "url": "https://www.donga.com/news/Economy/article/all/20261225/135265124/2",
+   "source": "donga.com",
+   "published": "2026-12-24T16:43:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "c56c5ab286a0",
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "published": "2026-12-24T16:02:30+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "e1e483354d52",
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch",
+   "published": "2026-12-24T16:01:28+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "ea5cfc059324",
+   "title": "캐시 우드, TSMC 900만 달러 추가 매수…앤트로픽 비중 축소",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98843",
+   "source": "thefairnews.co.kr",
+   "published": "2026-12-24T15:02:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "e0fb1865d3f7",
+   "title": "AI 에이전트 투자 확산…해킹·무단매매 위험에 감독 공백 우려",
+   "url": "https://news.tf.co.kr/read/economy/2404714.htm",
+   "source": "news.tf.co.kr",
+   "published": "2026-12-24T15:01:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "030bc2c4c896",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch",
+   "published": "2026-12-24T15:00:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "85146fb91c01",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "source": "The Hacker News",
+   "published": "2026-12-24T14:06:20+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "9d82cfb126fc",
+   "title": "AI 안전성 검증 사각지대…한국 출시 전 평가 '0건'",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124936",
+   "source": "4th.kr",
+   "published": "2026-12-24T11:38:00+00:00",
+   "tag": "출시",
+   "lang": "ko"
+  },
+  {
+   "id": "c40027f7df99",
+   "title": "‘연구 제한’ 앤트로픽에 오픈소스팀 ‘분노의 연대’",
+   "url": "https://www.khan.co.kr/article/202612242033025",
+   "source": "khan.co.kr",
+   "published": "2026-12-24T11:33:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "8eb209ebdd0b",
+   "title": "글씨 쓰는 소리만 들었는데…챗GPT, 종이에 적힌 문장 알아냈다",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725303",
+   "source": "digitaltoday.co.kr",
+   "published": "2026-12-24T11:26:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "a1c42215f755",
+   "title": "AI 토큰 사용량 88%가 중국산 모델…가성비 해킹의 시대 열었다",
+   "url": "https://www.mk.co.kr/article/12242613",
+   "source": "mk.co.kr",
+   "published": "2026-12-24T10:38:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
   {
    "id": "0915a61cba05",
    "title": "LG전자, 구글과 차량용 AI 협력 강화···인포테인먼트 넘어 SDV 플랫폼...",
@@ -1241,114 +1349,6 @@
    "url": "https://www.segye.com/newsView/20261223514860?OutUrl=naver",
    "source": "segye.com",
    "published": "2026-12-23T15:00:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "0641310d7169",
-   "title": "삼성자산운용, '돈 버는 AI'에 주목...메타·앤트로픽 42.55% 편입",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517453",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-23T14:56:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "a02ad931564b",
-   "title": "AI 답변 안으로 들어가는 광고, 구글·오픈AI·앤트로픽의 서로 다른 선...",
-   "url": "https://platum.kr/archives/302119",
-   "source": "platum.kr",
-   "published": "2026-12-23T14:22:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "5e51dbc9f194",
-   "title": "클로드서 국내 판례 기반 답변…로앤컴퍼니 '슈퍼로이어' 연동",
-   "url": "https://www.etnews.com/20261223000497",
-   "source": "etnews.com",
-   "published": "2026-12-23T14:02:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "ef1cf3921162",
-   "title": "[IT 리뷰] 타임케틀 라이브토크, 외국어 장벽 낮추는 AI 웨어러블",
-   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1110741",
-   "source": "discoverynews.kr",
-   "published": "2026-12-23T13:34:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "851377f1134d",
-   "title": "아이반티, AI 자동화 공격에 ITSM 클라우드 전면 중단…복구 날짜도 티켓...",
-   "url": "https://www.wikitree.co.kr/articles/1185904",
-   "source": "wikitree.co.kr",
-   "published": "2026-12-23T13:10:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "06e814894177",
-   "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
-   "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html?partner=naver",
-   "source": "nytimes.com",
-   "published": "2026-12-23T13:06:00+00:00",
-   "tag": "소식",
-   "lang": "en"
-  },
-  {
-   "id": "8d1e8ed189dd",
-   "title": "앤트로픽 AI, 이미 인간의 손을 떠났나…작동 원리도 모르는 지능의 통...",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308102",
-   "source": "topstarnews.net",
-   "published": "2026-12-23T12:50:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "77649298eb6d",
-   "title": "[기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는",
-   "url": "https://byline.network/?p=9004111222633203",
-   "source": "byline.network",
-   "published": "2026-12-23T12:48:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "1ba3c2360332",
-   "title": "2026년 세계 경제의 ‘나비효과’…AI 선정 K트렌드 30 [스페셜 리포트]",
-   "url": "https://www.mk.co.kr/article/12237667",
-   "source": "mk.co.kr",
-   "published": "2026-12-23T12:01:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "684a62114e83",
-   "title": "미래에셋 '글로벌LLM액티브 ETF', 상장 후 수익률 32.74% 기록",
-   "url": "https://www.cnbizm.com/news/articleView.html?idxno=325898",
-   "source": "cnbizm.com",
-   "published": "2026-12-23T11:34:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "c9a4da97a989",
-   "title": "AI 답변에 우리 브랜드 얼마나 등장할까…데이블, '에이티어' 출시",
-   "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93411",
-   "source": "woodkorea.co.kr",
-   "published": "2026-12-23T11:30:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "ece8c5659de2",
-   "title": "[단독] 특검이 수사기록 맡기려는 'AI 업체' 기자가 찾아가봤다",
-   "url": "https://news.jtbc.co.kr/article/NB12334511?influxDiv=NAVER",
-   "source": "news.jtbc.co.kr",
-   "published": "2026-12-23T11:07:00+00:00",
    "tag": "소식",
    "lang": "ko"
   }
