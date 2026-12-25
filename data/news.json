@@ -1,7 +1,142 @@
 {
- "updated_at": "2026-12-25T10:46:09+00:00",
+ "updated_at": "2026-12-25T18:48:19+00:00",
  "count": 150,
  "items": [
+  {
+   "id": "6234443185fc",
+   "title": "쏟아지는 ‘AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열",
+   "url": "https://www.donga.com/news/Economy/article/all/20261225/135267573/2",
+   "source": "donga.com",
+   "published": "2026-12-25T16:44:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "29898742631a",
+   "title": "AI 보안 위협에 비트코인 가격 45% 뚝… 내년 목표가 ‘반토막’",
+   "url": "https://www.donga.com/news/Economy/article/all/20261225/135267564/2",
+   "source": "donga.com",
+   "published": "2026-12-25T16:43:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "6808e9ab5708",
+   "title": "AI 부리는 최대 큰손은 AI 에이전트… 토큰 사용량 79% 차지",
+   "url": "https://www.donga.com/news/Economy/article/all/20261225/135267578/2",
+   "source": "donga.com",
+   "published": "2026-12-25T16:43:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "7c9743f85729",
+   "title": "앤트로픽 주가 11.1% 급락 딛고 상장 후 최고가…스페이스X와 시총 격차...",
+   "url": "https://www.wikitree.co.kr/articles/1186470",
+   "source": "wikitree.co.kr",
+   "published": "2026-12-25T16:40:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "8fbf0b5ceb0f",
+   "title": "시 쓰고 음악 만들고 결혼식까지…인간 감독 벗어나는 AI",
+   "url": "https://www.joongang.co.kr/article/25490869",
+   "source": "joongang.co.kr",
+   "published": "2026-12-25T15:03:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "2ad7a74cc9ef",
+   "title": "앤트로픽 상장 후 최고가 157달러… 스페이스X와 시총 격차 80억달러",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3460728",
+   "source": "newscj.com",
+   "published": "2026-12-25T14:24:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "0b99478ee785",
+   "title": "오픈AI, 서울서 '하드웨어 마케팅 매니저' 채용",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3460726",
+   "source": "newscj.com",
+   "published": "2026-12-25T14:20:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "4d929539501b",
+   "title": "챗GPT·클로드에 송금 부탁한다…헤일로, AI 에이전트 연동 송금 앱 내년...",
+   "url": "https://www.venturesquare.net/1140142/",
+   "source": "venturesquare.net",
+   "published": "2026-12-25T14:11:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "fbb2fa8db55e",
+   "title": "최시원, AI 집회 사진 공유 후 머쓱한 해명 \"하나 또 배웠습니다\" [RE:스...",
+   "url": "https://www.tvreport.co.kr/star/article/1101291/",
+   "source": "tvreport.co.kr",
+   "published": "2026-12-25T12:42:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "6be9d3557966",
+   "title": "환자 반박에 무너진 AI 의료 조언… 13개 모델 전부 안전 권고 철회",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3460709",
+   "source": "newscj.com",
+   "published": "2026-12-25T12:28:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "026ab321653e",
+   "title": "[Interview] 조강원 모레 대표 | “AI 데이터센터, 이제 토큰 공장… 원가...",
+   "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800019.html",
+   "source": "economychosun.com",
+   "published": "2026-12-25T12:14:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "4c46a993c2fb",
+   "title": "보안 실패는 경영 실패…‘AI 해킹 시대’ 기업 생존 전략",
+   "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800039.html",
+   "source": "economychosun.com",
+   "published": "2026-12-25T12:14:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "f1d4785c9338",
+   "title": "코인베이스 AI 에이전트, 예측시장 주문까지 짠다…체결 버튼은 끝까지...",
+   "url": "https://www.wikitree.co.kr/articles/1186433",
+   "source": "wikitree.co.kr",
+   "published": "2026-12-25T11:24:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "c719d2f5e5c5",
+   "title": "[2026 교계 결산] AI 시대, 교회가 마주한 질문들",
+   "url": "https://www.nocutnews.co.kr/news/6627138?utm_source=naver&utm_medium=article&utm_campaign=20261225194729",
+   "source": "nocutnews.co.kr",
+   "published": "2026-12-25T10:48:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "b45f93b4ca02",
+   "title": "'돈 버는 AI' 찾아라…운용사 ETF 차별화 경쟁",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=762169",
+   "source": "econovill.com",
+   "published": "2026-12-25T10:48:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
   {
    "id": "ee7fb91c7002",
    "title": "[AI 예측] 신작 내고도 외면…앤트로픽 ‘최고 AI’ 2%, 8%p 급락",
@@ -44,6 +179,15 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218872",
    "source": "AI타임스",
    "published": "2026-12-25T09:48:07+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "a58df4e7534b",
+   "title": "李대통령, “잘 키운 모두아이, 열 클로드 안 부럽다”...‘모두의 AI’...",
+   "url": "https://www.kyeonggi.com/article/20261225580110",
+   "source": "kyeonggi.com",
+   "published": "2026-12-25T09:18:00+00:00",
    "tag": "소식",
    "lang": "ko"
   },
@@ -1206,150 +1350,6 @@
    "source": "hansbiz.co.kr",
    "published": "2026-12-24T08:24:00+00:00",
    "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "cbdf7bd6e71a",
-   "title": "데이터 기반 브랜딩부터 AI 검색 대응까지… 플라노바, 병원 맞춤형 통...",
-   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411645",
-   "source": "fntoday.co.kr",
-   "published": "2026-12-24T08:24:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "274739b6906b",
-   "title": "[그게 뭔가요] AI 취약점에 점수 매기는 ‘AIVSS’",
-   "url": "https://byline.network/?p=9004111222633384",
-   "source": "byline.network",
-   "published": "2026-12-24T08:22:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "fe55194994c0",
-   "title": "'로봇이 북을 쳐' AI 스타트업 제논, 코스닥 상장",
-   "url": "https://www.hankookilbo.com/news/article/A2026122417140003897?did=NA",
-   "source": "hankookilbo.com",
-   "published": "2026-12-24T08:21:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "91a08b401696",
-   "title": "KB금융, 2027 조직개편 실시·오픈AI와 그룹 AI 전환 기술 협력 모색",
-   "url": "https://www.wsobi.com/news/articleView.html?idxno=400885",
-   "source": "wsobi.com",
-   "published": "2026-12-24T08:14:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "e96767130c9b",
-   "title": "GPT-6.3 아스트라, 펜 소리만으로 필기 내용 추정...20개 중 11개 맞혀",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218839",
-   "source": "AI타임스",
-   "published": "2026-12-24T08:12:57+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "02491b943d0e",
-   "title": "30대 “AI 없인 회사일도 못 해” vs 60대 “제미나이? 그게 뭔데”",
-   "url": "https://www.donga.com/news/Economy/article/all/20261224/135263046/1",
-   "source": "donga.com",
-   "published": "2026-12-24T08:12:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "e62a9855987e",
-   "title": "\"수학 질문했더니 성능 강등 당해\" 협조 거부하는 클로드…왜?",
-   "url": "https://view.asiae.co.kr/article/2026122417000835559",
-   "source": "view.asiae.co.kr",
-   "published": "2026-12-24T08:08:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "176aeeb94582",
-   "title": "클로드 코드팀, 장기 로드맵 포기...\"무엇을 만들지가 중요\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218841",
-   "source": "AI타임스",
-   "published": "2026-12-24T08:05:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "cb20b3af44a5",
-   "title": "경영 개편과 AI 확산, 규제 변화까지…2026년 10대 뉴스",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63511",
-   "source": "gamevu.co.kr",
-   "published": "2026-12-24T08:04:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "32a65087081d",
-   "title": "크래프톤 '배틀그라운드', AI 배그 최강 가리는 'AUBG' 공개",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63512",
-   "source": "gamevu.co.kr",
-   "published": "2026-12-24T08:00:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "d65849592ad6",
-   "title": "클로드 코드 배우고 똑똑해진 거 같았는데…[두런두런AI ㉞]",
-   "url": "https://www.hani.co.kr/arti/economy/it/1293559.html",
-   "source": "hani.co.kr",
-   "published": "2026-12-24T07:54:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "f3c191450fff",
-   "title": "해킹 시달린 금융권, '보안 강화' 속도…2027년 AI 위협 대응체계 재편",
-   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411765",
-   "source": "epnc.co.kr",
-   "published": "2026-12-24T07:52:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "588a5b857da3",
-   "title": "“보안투자 우수기업도 AI 해킹엔 속수무책”… 상장사 정보보호 공시 ...",
-   "url": "https://biz.chosun.com/it-science/ict/2026/12/24/6YYQCYAOA5DOVOYGKTGIAUNU6M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "source": "biz.chosun.com",
-   "published": "2026-12-24T07:48:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "bf8482f58944",
-   "title": "오픈AI·앤트로픽 '최신 AI' 돈 낸 기업에 먼저 공개 논의",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3460437",
-   "source": "newscj.com",
-   "published": "2026-12-24T07:46:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "7873ed92f4f9",
-   "title": "SK그룹 회장 최태원 'AI 수익화' 거점 넓힌다, 13조 펀드로 로봇·자율주...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455279",
-   "source": "businesspost.co.kr",
-   "published": "2026-12-24T07:44:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "d72cd3cdc205",
-   "title": "준에이엑스, 무설치 문서 편집·AI 코딩 등 'Jun' 5종 무료 베타 공개",
-   "url": "https://www.mt.co.kr/industry/2026/12/24/2026122412285514464",
-   "source": "mt.co.kr",
-   "published": "2026-12-24T07:35:00+00:00",
-   "tag": "할인",
    "lang": "ko"
   }
  ]
