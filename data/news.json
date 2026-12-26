@@ -1,7 +1,151 @@
 {
- "updated_at": "2026-12-26T17:43:43+00:00",
+ "updated_at": "2026-12-26T22:00:09+00:00",
  "count": 150,
  "items": [
+  {
+   "id": "91b43cc492d4",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch",
+   "published": "2026-12-26T21:30:32+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "67987316e985",
+   "title": "코딩 AI 노린 악성 스킬 1만개 포착…기업 개발 인프라 위협",
+   "url": "https://www.yna.co.kr/view/AKR20261224138800017?input=1195m",
+   "source": "yna.co.kr",
+   "published": "2026-12-26T21:30:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "3dd9827e1012",
+   "title": "AI Tools Aided Intrusions Against Five Binance Employees",
+   "url": "https://econotimes.com/AI-Tools-Aided-Intrusions-Against-Five-Binance-Employees-1789904",
+   "source": "econotimes.com",
+   "published": "2026-12-26T21:20:00+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "f7ef408f3c5f",
+   "title": "[격변 2026] 소설 전성시대 속 새로운 독서 문화…AI 시대 마주한 출판계",
+   "url": "https://www.dailian.co.kr/news/view/1730655/?sc=Naver",
+   "source": "dailian.co.kr",
+   "published": "2026-12-26T21:14:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "06fd26a7894a",
+   "title": "북한 해커, 미국 AI 서비스 악용해 1400명 이상 피해…FBI \"4억달러 이상...",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010392",
+   "source": "asiatoday.co.kr",
+   "published": "2026-12-26T21:14:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "6667aad666f0",
+   "title": "[AI 비서②] 결제는 AI가, 책임은 이용자가… \"오작동 책임 전가는 약관...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122311512355175",
+   "source": "ddaily.co.kr",
+   "published": "2026-12-26T21:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "7aabf7637a26",
+   "title": "[전문가칼럼] 세상을 쪼개어 셈하는 언어, ‘토큰’이 AI 경제를 바꾼다",
+   "url": "https://www.ddaily.co.kr/page/view/2026122618235618683",
+   "source": "ddaily.co.kr",
+   "published": "2026-12-26T21:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "c9890837080f",
+   "title": "[인터뷰] 르네 로 피그마 부사장 “AI 시대 생존법은 협업… 디자인 넘...",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/27/IJRLPPWG3VCWDP7UHQ3TP7IUOU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "source": "biz.chosun.com",
+   "published": "2026-12-26T21:01:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "0486ed15fac6",
+   "title": "[4th리포트] AI 에이전트의 거짓말…국민 일상·기업 업무 맡겨도 되나",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124965",
+   "source": "4th.kr",
+   "published": "2026-12-26T21:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "6b142f45fe06",
+   "title": "[AI 보안정책진단 ②] 운영 맡겨도 남는 기관 책임…공공 클라우드 보안...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122523172948745",
+   "source": "ddaily.co.kr",
+   "published": "2026-12-26T21:00:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "b7a2d7857bad",
+   "title": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 '징벌' 치우쳐",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003769",
+   "source": "it.chosun.com",
+   "published": "2026-12-26T21:00:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "513903ffadf0",
+   "title": "北 해커, 美 AI 총동원…얼굴 훔쳐 5300억 털어",
+   "url": "https://www.dt.co.kr/article/12102460?ref=naver",
+   "source": "dt.co.kr",
+   "published": "2026-12-26T21:00:00+00:00",
+   "tag": "보안",
+   "lang": "ko"
+  },
+  {
+   "id": "73de0cf4daaf",
+   "title": "클로드 웹 방문 508% 폭증…챗GPT·제미나이와 'AI 3강' 굳히나",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01098806645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "edaily.co.kr",
+   "published": "2026-12-26T21:00:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
+  {
+   "id": "d9ffe155b53e",
+   "title": "폰으로 AI 찾던 금융위, 내년엔 구독료 지원…금감원은 'AI 대 AI' 실험",
+   "url": "https://www.news1.kr/finance/general-finance/6398426",
+   "source": "news1.kr",
+   "published": "2026-12-26T21:00:00+00:00",
+   "tag": "할인",
+   "lang": "ko"
+  },
+  {
+   "id": "fc0b80cb7d7c",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source": "TechCrunch",
+   "published": "2026-12-26T18:25:12+00:00",
+   "tag": "소식",
+   "lang": "en"
+  },
+  {
+   "id": "0ba39b444055",
+   "title": "미국 하원, 법안 작성 예산 26.5% 증액…법안 폭증은 챗GPT 이전부터 시...",
+   "url": "https://www.wikitree.co.kr/articles/1186629",
+   "source": "wikitree.co.kr",
+   "published": "2026-12-26T18:10:00+00:00",
+   "tag": "소식",
+   "lang": "ko"
+  },
   {
    "id": "72936922a6e5",
    "title": "[뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새...",
@@ -1205,150 +1349,6 @@
    "url": "https://www.wikitree.co.kr/articles/1186396",
    "source": "wikitree.co.kr",
    "published": "2026-12-25T06:08:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "65736ff4c113",
-   "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복…83%서 안전기준 무너져",
-   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633738",
-   "source": "mdtoday.co.kr",
-   "published": "2026-12-25T06:06:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "17397da3245e",
-   "title": "오픈AI 첫 굿즈 출시 앞두고 “연봉 5.6억” 채용 공고",
-   "url": "https://www.kmib.co.kr/article/20261225500202",
-   "source": "kmib.co.kr",
-   "published": "2026-12-25T05:53:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "1b52617ee471",
-   "title": "관세청 세관신고 웹 'AI 해킹' 정황…86만명 개인정보 유출 추정",
-   "url": "https://www.hidomin.com/news/articleView.html?idxno=735367",
-   "source": "hidomin.com",
-   "published": "2026-12-25T05:50:00+00:00",
-   "tag": "보안",
-   "lang": "ko"
-  },
-  {
-   "id": "c5c608424cc4",
-   "title": "[병원 GEO INDEX] “성형외과 어디가 좋아?” 물어보니…AI 추천 공동 1위...",
-   "url": "https://www.ibabynews.com/news/articleView.html?idxno=159021",
-   "source": "ibabynews.com",
-   "published": "2026-12-25T05:50:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "9e0dc15a2c5b",
-   "title": "이 대통령, '모두의 AI' 이용 독려… \"열 끌로드 안 부럽다\"",
-   "url": "https://www.ajunews.com/view/20261225144347506",
-   "source": "ajunews.com",
-   "published": "2026-12-25T05:48:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "be106af45361",
-   "title": "[병원 GEO INDEX] “라식·라섹 안과 어디가 좋아?” 물어보니…AI 추천 ...",
-   "url": "https://www.ibabynews.com/news/articleView.html?idxno=159022",
-   "source": "ibabynews.com",
-   "published": "2026-12-25T05:48:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "38ee89293822",
-   "title": "[병원 GEO INDEX] “치과 어디가 좋아?” 물어보니…AI 추천 1위 하루플란...",
-   "url": "https://www.ibabynews.com/news/articleView.html?idxno=159023",
-   "source": "ibabynews.com",
-   "published": "2026-12-25T05:44:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "a918d452679e",
-   "title": "[병원 GEO INDEX] “병원 어디가 좋아?” AI 5곳에 물어보니…언급률 1위...",
-   "url": "https://www.ibabynews.com/news/articleView.html?idxno=159025",
-   "source": "ibabynews.com",
-   "published": "2026-12-25T05:10:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "364a67a31cd3",
-   "title": "[병원 GEO INDEX] “소아청소년과 어디가 좋아?” 물어보니…AI 추천 1위...",
-   "url": "https://www.ibabynews.com/news/articleView.html?idxno=159024",
-   "source": "ibabynews.com",
-   "published": "2026-12-25T05:10:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8ef1322c1652",
-   "title": "\"뇌졸중? 병원 안 가\" 떼쓰니…AI \"자가 관리 가능\" 위험한 조언",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=01571126645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "source": "edaily.co.kr",
-   "published": "2026-12-25T05:03:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "e09a02a71add",
-   "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
-   "source": "AI타임스",
-   "published": "2026-12-25T03:00:20+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "b878057d71f9",
-   "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
-   "source": "AI타임스",
-   "published": "2026-12-25T02:47:08+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "c81c73cbcb73",
-   "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
-   "source": "AI타임스",
-   "published": "2026-12-25T02:23:40+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "8eba842de37d",
-   "title": "오픈AI, 첫 AI 기기 출시 임박...한국 마케팅·오프라인 유통 인력 채용",
-   "url": "https://www.m-economynews.com/news/article.html?no=74799",
-   "source": "m-economynews.com",
-   "published": "2026-12-25T02:18:00+00:00",
-   "tag": "출시",
-   "lang": "ko"
-  },
-  {
-   "id": "2b5227b101bb",
-   "title": "생성형 AI 확산에 창작자 보상 부각…콘텐츠 관련주 움직이나",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517912",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-25T02:14:00+00:00",
-   "tag": "소식",
-   "lang": "ko"
-  },
-  {
-   "id": "9f497a4ba2c2",
-   "title": "AI 전환기의 노동시장, 전체 고용 늘었으나 청년층은↓",
-   "url": "https://kidd.co.kr/news/248611",
-   "source": "kidd.co.kr",
-   "published": "2026-12-25T02:10:00+00:00",
    "tag": "소식",
    "lang": "ko"
   }
